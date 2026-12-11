@@ -1322,7 +1322,7 @@ function relativeMonthLabel(month, now = new Date()) {
  const [year, number] = month.split('-').map(Number);
  const offset = (year - value('year')) * 12 + number - value('month');
  if (month === '2027-03') return '旅途中';
- return offset === 0 ? '本月' : offset === 1 ? '下個月' : month === '2027-02' ? '出發當月' : offset < 0 ? '先前待辦' : '提前安排';
+ return offset === 0 ? '本月' : offset === 1 ? '下個月' : month === '2027-02' ? '出發前' : offset < 0 ? '先前待辦' : '提前安排';
 }
 const taskGroups = [...new Set(taskRows.map(row => row.dataset.deadline.slice(0, 7)))].map(month => {
  const rows = taskRows.filter(row => row.dataset.deadline.startsWith(month));
