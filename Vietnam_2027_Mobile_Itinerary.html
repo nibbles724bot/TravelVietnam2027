@@ -774,6 +774,7 @@ progress::-moz-progress-bar { background: #547c60; border-radius: 999px; }
 .task-month-count { margin-inline-start: auto; font-size: 12px; font-weight: 500; color: var(--berry); }
 .task-month-note { margin: 6px 0 12px; }
 .task-month .pretrip-list { border-top: 1px solid var(--line); }
+.task-month .pretrip-list:empty { display: none; }
 .month-complete .task-month-count { color: var(--muted); }
 .day-transit { border-block: 1px solid var(--line); margin: 0 0 16px; }
 .day-transit summary { cursor: pointer; min-height: 48px; padding: 13px 0; color: var(--berry); font-size: 13px; font-weight: 600; }
@@ -816,7 +817,7 @@ progress::-moz-progress-bar { background: #547c60; border-radius: 999px; }
   <div class="booking-progress"><p id="booking-summary" class="small" aria-live="polite"></p><progress id="booking-meter" aria-label="待辦完成進度"></progress></div>
   <label class="booking-filter"><input id="only-open-tasks" type="checkbox">只顯示未完成<span id="booking-filter-count" class="filter-count" aria-hidden="true"></span></label>
   <p id="booking-empty" class="completion-note" role="status" hidden>目前沒有未完成項目，可取消篩選查看全部。</p>
-  <p class="booking-plan-note small">依建議處理月份安排；尚未開放預約的項目可先洽詢。</p>
+  <p class="booking-plan-note small">依建議處理月份安排，日期可依店家回覆調整。</p>
   <div id="pretrip-list" class="pretrip-months"></div>
 </section></div><div id="days">
 <span id="day-announcement" class="sr-only" role="status"></span>
@@ -1293,12 +1294,19 @@ for (const row of pretripList.children) {
  const day = new URL(row.querySelector('a').href).searchParams.get('view');
  row.dataset.deadline ||= deadlineForDay[day] || '2027-02-26';
  let action = '完成';
+ const reservation = [
+   [/4U Beach/, '2027-02-13', '預約海景座位'],
+   [/Luxury Herbal Spa/, '2027-02-13', '預約四手按摩'],
+   [/La Spa Hoi An/, '2027-02-16', '預約'],
+   [/機場接送/, '2027-02-20', '安排'],
+   [/迦南島椰子船/, '2027-02-23', '預約']
+ ].find(([pattern]) => pattern.test(title));
  if (title.includes('確認明日椰子船')) {
    row.dataset.deadline = '2027-03-01';
    action = '再次確認';
- } else if (/機場接送|4U Beach|Luxury Herbal Spa|La Spa Hoi An|迦南島椰子船/.test(title)) {
-   row.dataset.deadline = '2026-12-31';
-   action = '先洽詢可預約時間';
+ } else if (reservation) {
+   row.dataset.deadline = reservation[1];
+   action = reservation[2];
  } else if (/電子簽證|巴拿山門票|包車/.test(title)) {
    row.dataset.deadline = title.includes('電子簽證') ? '2027-01-27' : '2027-01-31';
    action = title.includes('電子簽證') ? '辦理' : '安排';
@@ -1311,9 +1319,9 @@ for (const row of pretripList.children) {
 [...pretripList.children].sort((a,b) => a.dataset.deadline.localeCompare(b.dataset.deadline)).forEach(row => pretripList.append(row));
 const taskRows = [...pretripList.querySelectorAll('li')];
 const monthNotes = {
- '2026-12': '先聯絡接送、熱門餐廳與體驗；確認預約完成後再勾選，尚未開放就保留待辦。',
+ '2026-12': '本月暫無需完成項目；餐廳、按摩、機場接送與椰子船於 2 月安排即可。',
  '2027-01': '辦理電子簽證，安排巴拿山門票與兩段跨城包車。',
- '2027-02': '確認餐廳預約、購買 eSIM，保存出發時需要的資訊。',
+ '2027-02': '本月集中處理預約與 eSIM；收到店家確認後再勾選完成。',
  '2027-03': '旅途中再次確認隔日集合位置與預約內容。'
 };
 function relativeMonthLabel(month, now = new Date()) {
@@ -1324,7 +1332,13 @@ function relativeMonthLabel(month, now = new Date()) {
  if (month === '2027-03') return '旅途中';
  return offset === 0 ? '本月' : offset === 1 ? '下個月' : month === '2027-02' ? '出發前' : offset < 0 ? '先前待辦' : '提前安排';
 }
-const taskGroups = [...new Set(taskRows.map(row => row.dataset.deadline.slice(0, 7)))].map(month => {
+function currentPlanningMonth() {
+ const parts = new Intl.DateTimeFormat('en', { timeZone: 'Asia/Taipei', year: 'numeric', month: '2-digit' }).formatToParts(new Date());
+ return parts.find(part => part.type === 'year').value + '-' + parts.find(part => part.type === 'month').value;
+}
+const planningMonths = new Set(taskRows.map(row => row.dataset.deadline.slice(0, 7)));
+if (currentPlanningMonth() <= '2027-03') planningMonths.add(currentPlanningMonth());
+const taskGroups = [...planningMonths].sort().map(month => {
  const rows = taskRows.filter(row => row.dataset.deadline.startsWith(month));
  const section = document.createElement('section');
  section.className = 'task-month';
@@ -1353,7 +1367,10 @@ const taskGroups = [...new Set(taskRows.map(row => row.dataset.deadline.slice(0,
  return { section, rows, count, month };
 });
 function refreshMonthLabels() {
- for (const group of taskGroups) group.section.querySelector('.task-month-period').textContent = relativeMonthLabel(group.month);
+ for (const group of taskGroups) {
+   group.section.querySelector('.task-month-period').textContent = relativeMonthLabel(group.month);
+   if (!group.rows.length && group.month !== currentPlanningMonth()) group.section.hidden = true;
+ }
 }
 document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshMonthLabels(); });
 const onlyOpenTasks = document.getElementById('only-open-tasks');
@@ -1372,8 +1389,8 @@ function updateTasks() {
   for (const row of taskRows) row.hidden = onlyOpenTasks.checked && row.querySelector('input').checked;
   for (const group of taskGroups) {
     const open = group.rows.filter(row => !row.querySelector('input').checked).length;
-    group.count.textContent = open ? open + ' 項待處理／共 ' + group.rows.length + ' 項' : '已完成 ' + group.rows.length + ' 項';
-    group.section.hidden = onlyOpenTasks.checked && open === 0;
+    group.count.textContent = !group.rows.length ? '暫無待辦' : open ? open + ' 項待處理／共 ' + group.rows.length + ' 項' : '已完成 ' + group.rows.length + ' 項';
+    group.section.hidden = (!group.rows.length && group.month !== currentPlanningMonth()) || (onlyOpenTasks.checked && open === 0);
     group.section.classList.toggle('month-complete', open === 0);
   }
   for (const date of dates) {
