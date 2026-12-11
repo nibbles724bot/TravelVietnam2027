@@ -723,6 +723,7 @@ progress::-moz-progress-bar { background: #547c60; border-radius: 999px; }
 #pretrip-list li.completed strong { color: var(--muted); text-decoration: none; font-weight: 500; }
 #pretrip-list li.completed .small { background: #e8f2e6; }
 .deadline-hint { display: inline-block; margin-top: 3px; }
+#pretrip .visa-fee { color: var(--berry); font-weight: 700; }
 .completion-note { padding: 12px 14px; border-inline-start: 3px solid #6a9975; border-radius: 7px; color: #355c49; background: var(--rose); font-size: 13px; line-height: 1.8; }
 #packing input:checked + span { color: var(--muted); text-decoration: none; }
 #packing label.check:has(input:checked) { background: #f4f8f3; }
@@ -1267,7 +1268,7 @@ updateDepartureCountdown();
 document.addEventListener('visibilitychange', () => { if (!document.hidden) updateDepartureCountdown(); });
 
 const bookingExtras = [
- ['越南電子簽證', '出發前優先完成', '2027-01-27', 'overview'],
+ ['越南電子簽證', '出發前優先完成', '2027-01-30', 'overview'],
  ['峴港至會安包車', '03/01｜五行山後前往會安', '2027-02-20', 'd3'],
  ['會安至峴港包車', '03/03｜飯店寄放行李', '2027-02-22', 'd5'],
  ['購買 eSIM', '出發前購買，保存安裝與啟用資訊', '2027-02-20', 'overview']
@@ -1281,6 +1282,21 @@ for (const [title, note, deadline, day] of bookingExtras) {
  label.textContent = title;
  const detail = document.createElement('small');
  detail.textContent = note;
+ if (title === '越南電子簽證') {
+   // Preserve the original completion key when adding richer visa information.
+   row.dataset.taskKey = '越南電子簽證出發前優先完成';
+   link.href = 'https://evisa.gov.vn/';
+   link.target = '_blank';
+   link.rel = 'noopener noreferrer';
+   delete link.dataset.itineraryLink;
+   label.append(' ↗');
+   const fee = document.createElement('b');
+   fee.className = 'visa-fee';
+   fee.textContent = 'US$25';
+   detail.replaceChildren('單次入境 Single Entry｜', fee, document.createElement('br'),
+     '最長 90 天（依核准日期）', document.createElement('br'),
+     '建議申請時間：出發前 3–4 週');
+ }
  label.append(document.createElement('br'), detail);
  link.append(label);
  row.dataset.deadline = deadline;
@@ -1308,12 +1324,12 @@ for (const row of pretripList.children) {
    row.dataset.deadline = reservation[1];
    action = reservation[2];
  } else if (/電子簽證|巴拿山門票|包車/.test(title)) {
-   row.dataset.deadline = title.includes('電子簽證') ? '2027-01-27' : '2027-01-31';
+   row.dataset.deadline = title.includes('電子簽證') ? '2027-01-30' : '2027-01-31';
    action = title.includes('電子簽證') ? '辦理' : '安排';
  }
  const hint = document.createElement('small');
  hint.className = 'deadline-hint';
- hint.textContent = (action === '再次確認' ? '' : '建議 ') + row.dataset.deadline.slice(5).replace('-', '/') + (action === '再次確認' ? ' 再次確認' : ' 前' + action);
+ hint.textContent = title.includes('電子簽證') ? '本趟建議 01/30–02/06 送件' : (action === '再次確認' ? '' : '建議 ') + row.dataset.deadline.slice(5).replace('-', '/') + (action === '再次確認' ? ' 再次確認' : ' 前' + action);
  row.querySelector('strong').append(document.createElement('br'), hint);
 }
 [...pretripList.children].sort((a,b) => a.dataset.deadline.localeCompare(b.dataset.deadline)).forEach(row => pretripList.append(row));
