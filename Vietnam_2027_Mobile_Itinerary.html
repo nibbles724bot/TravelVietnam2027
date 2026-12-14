@@ -1323,21 +1323,26 @@ for (const row of pretripList.children) {
  } else if (reservation) {
    row.dataset.deadline = reservation[1];
    action = reservation[2];
- } else if (/電子簽證|巴拿山門票|包車/.test(title)) {
+ } else if (title.includes('巴拿山門票')) {
+   row.dataset.deadline = '2027-02-26';
+   action = '確認天氣、票種與購票方式';
+ } else if (/電子簽證|包車/.test(title)) {
    row.dataset.deadline = title.includes('電子簽證') ? '2027-01-30' : '2027-01-31';
    action = title.includes('電子簽證') ? '辦理' : '安排';
  }
  const hint = document.createElement('small');
  hint.className = 'deadline-hint';
- hint.textContent = title.includes('電子簽證') ? '本趟建議 01/30–02/06 送件' : (action === '再次確認' ? '' : '建議 ') + row.dataset.deadline.slice(5).replace('-', '/') + (action === '再次確認' ? ' 再次確認' : ' 前' + action);
+ if (title.includes('電子簽證')) hint.textContent = '本趟建議 01/30–02/06 送件';
+ else if (title.includes('巴拿山門票')) hint.textContent = '02/26–02/27 確認天氣與票種；可當天現場購票';
+ else hint.textContent = (action === '再次確認' ? '' : '建議 ') + row.dataset.deadline.slice(5).replace('-', '/') + (action === '再次確認' ? ' 再次確認' : ' 前' + action);
  row.querySelector('strong').append(document.createElement('br'), hint);
 }
 [...pretripList.children].sort((a,b) => a.dataset.deadline.localeCompare(b.dataset.deadline)).forEach(row => pretripList.append(row));
 const taskRows = [...pretripList.querySelectorAll('li')];
 const monthNotes = {
  '2026-12': '本月暫無需完成項目；餐廳、按摩、機場接送與椰子船於 2 月安排即可。',
- '2027-01': '辦理電子簽證，安排巴拿山門票與兩段跨城包車。',
- '2027-02': '本月集中處理預約與 eSIM；收到店家確認後再勾選完成。',
+ '2027-01': '辦理電子簽證，安排兩段跨城包車。',
+ '2027-02': '處理預約與 eSIM；巴拿山門票可先看天氣，再決定線上或現場購票。',
  '2027-03': '旅途中再次確認隔日集合位置與預約內容。'
 };
 function relativeMonthLabel(month, now = new Date()) {
