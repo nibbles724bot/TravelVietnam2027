@@ -821,6 +821,11 @@ main {
   border-radius: 30px;
   box-shadow: 0 10px 0 #f1d99f, 0 24px 48px rgb(139 85 48 / 10%);
 }
+/* Huninn has only a regular weight: never let the browser fake bold (it blurs small text). */
+body, button, input, textarea { font-synthesis-weight: none; font-synthesis: none; }
+.overview-links a { font-size: 14px; padding-inline: 16px; color: #5a3519; }
+a.map, button, .event > .map, .event-actions .map, .daily-google-map .map, .overnight .map { font-size: 13.5px; }
+.booked, .pending, .dashboard-task-count { font-size: 12px; }
 h1, h2, h3, .stay-route strong, section > h2, #booking h2, #place-copy-dialog h2, .geo-map figcaption strong {
   font-family: var(--round) !important;
 }
