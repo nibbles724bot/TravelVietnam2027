@@ -1,8 +1,9 @@
-<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#293f37"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/app-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32-f46461bb.png"><link rel="preload" as="image" href="/assets/hoi-an-cover-800-22dc28e5.webp" imagesrcset="/assets/hoi-an-cover-480-832c8fb0.webp 480w, /assets/hoi-an-cover-800-22dc28e5.webp 800w, /assets/hoi-an-cover-1200-fdaaa280.webp 1200w, /assets/hoi-an-cover-1600-630ce3f5.webp 1600w" imagesizes="(max-width: 640px) calc(100vw - 28px), (max-width: 840px) calc(100vw - 42px), 798px" fetchpriority="high"><title>峴港・會安｜2027 旅行手冊</title>
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#ffd43b"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/app-icon.png"><link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32-f46461bb.png"><link rel="preload" as="image" href="/assets/hoi-an-cover-800-22dc28e5.webp" imagesrcset="/assets/hoi-an-cover-480-832c8fb0.webp 480w, /assets/hoi-an-cover-800-22dc28e5.webp 800w, /assets/hoi-an-cover-1200-fdaaa280.webp 1200w, /assets/hoi-an-cover-1600-630ce3f5.webp 1600w" imagesizes="(max-width: 640px) calc(100vw - 28px), (max-width: 840px) calc(100vw - 42px), 798px" fetchpriority="high"><title>峴港・會安｜2027 旅行手冊</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@700&display=swap">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@700&display=swap"></noscript>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Huninn&display=swap">
 <style>
 :root {
   --ink: #332b28;
@@ -791,7 +792,185 @@ progress::-moz-progress-bar { background: #547c60; border-radius: 999px; }
  .day-transit th, .day-transit td { padding-inline: 3px; font-size: 11px; }
  .day-transit th:first-child { width: 43%; }
 }
-</style><a class="skip-link" href="#main-navigation">跳到行程導覽</a><main><span id="view-announcement" class="sr-only" role="status"></span><header id="top"><figure class="cover-photo"><img src="/assets/hoi-an-cover-800-22dc28e5.webp" srcset="/assets/hoi-an-cover-480-832c8fb0.webp 480w, /assets/hoi-an-cover-800-22dc28e5.webp 800w, /assets/hoi-an-cover-1200-fdaaa280.webp 1200w, /assets/hoi-an-cover-1600-630ce3f5.webp 1600w" sizes="(max-width: 640px) calc(100vw - 28px), (max-width: 840px) calc(100vw - 42px), 798px" alt="會安古城黃牆建築與河岸夕陽" width="1600" height="900" fetchpriority="high" loading="eager" decoding="async"><a href="https://vietnam.travel/things-to-do/holistic-wellness-hoi-an-beaches-and-resorts" target="_blank" rel="noopener noreferrer">Vietnam Tourism</a></figure><div class="cover-caption"><p>VIETNAM · PRIVATE JOURNEY 2027</p><h1>峴港・會安</h1><div>2027.02.27 — 03.04</div></div></header><div id="overview"><section class="trip-dashboard"><h2>峴港・會安旅行總覽</h2><p class="small">2027/02/27（六）—03/04（四）</p><div class="trip-facts"><span>距離出發<strong id="departure-countdown">—</strong></span><span>旅行天數<strong>6 天</strong></span><span>住宿<strong>3 間</strong></span><span>待確認<strong id="dashboard-pending">—</strong></span></div><h3>旅行路線</h3><ol class="stay-route"><li><strong>峴港</strong><span>2 晚</span><small>02/27–03/01</small></li><li><strong>會安</strong><span>2 晚</span><small>03/01–03/03</small></li><li><strong>峴港</strong><span>1 晚</span><small>03/03–03/04</small></li></ol><h3>每日旅程</h3><div class="dashboard-days" id="dashboard-days"></div></section>
+
+/* Cute monkey theme: banana yellow, monkey brown, jungle leaves. */
+:root {
+  --ink: #4a3426;
+  --muted: #8a6f5c;
+  --berry: #8b5530;
+  --rose: #fff0bf;
+  --paper: #fffdf6;
+  --line: #f1e2c2;
+  --surface: #fff7e0;
+  --banana: #ffd43b;
+  --banana-deep: #e9b10f;
+  --leaf: #6fae5b;
+  --leaf-soft: #e6f3dc;
+  --peach: #f6cfa6;
+  --round: "Huninn", "Yuanti TC", "PingFang TC", "Noto Sans TC", system-ui, sans-serif;
+}
+body {
+  color: var(--ink);
+  font-family: var(--round);
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='%23e9dcae' fill-opacity='.55'%3E%3Cpath d='M18 30c8-14 26-14 30-2-12 6-22 8-30 2Z'/%3E%3Cpath d='M78 92c6-12 22-13 26-2-10 5-19 7-26 2Z'/%3E%3C/g%3E%3Cg fill='%23f6d878' fill-opacity='.5'%3E%3Ccircle cx='90' cy='24' r='3'/%3E%3Ccircle cx='30' cy='86' r='2.5'/%3E%3C/g%3E%3C/svg%3E") 0 0 / 120px 120px,
+    #fdf3d9;
+}
+main {
+  border: 3px solid #f3dfae;
+  border-radius: 30px;
+  box-shadow: 0 10px 0 #f1d99f, 0 24px 48px rgb(139 85 48 / 10%);
+}
+h1, h2, h3, .stay-route strong, section > h2, #booking h2, #place-copy-dialog h2, .geo-map figcaption strong {
+  font-family: var(--round) !important;
+}
+
+/* Header: banana-yellow caption with a swinging monkey. */
+header, header.compact { background: var(--banana); border-radius: 24px; overflow: hidden; }
+.cover-photo img { border-radius: 24px 24px 0 0; }
+.cover-caption { position: relative; color: var(--ink); padding-inline-end: 110px; }
+header p { color: #9a6420; letter-spacing: .16em; font-weight: 700; }
+header h1, header.compact h1 { color: #5a3519; font-weight: 400; letter-spacing: .06em; }
+.cover-caption div { color: #7a4e28; font-weight: 700; }
+.cover-caption::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 10px;
+  background: radial-gradient(circle at 10px -2px, transparent 9px, #f6c62a 10px) 0 0 / 20px 10px repeat-x;
+  opacity: .55;
+}
+.monkey-swing {
+  position: absolute;
+  top: 0;
+  bottom: 6px;
+  right: clamp(12px, 4vw, 28px);
+  transform-origin: 50% 0;
+  animation: monkey-swing 3.2s ease-in-out infinite;
+  pointer-events: none;
+}
+.monkey-swing svg { display: block; height: 100%; width: auto; overflow: visible; }
+header.compact .cover-caption { padding-inline-end: 86px; }
+@keyframes monkey-swing {
+  0%, 100% { transform: rotate(7deg); }
+  50% { transform: rotate(-7deg); }
+}
+
+/* Cards and headings. */
+section { border: 2px solid var(--line); border-radius: 24px; background: var(--paper); }
+section > h2 { color: #5a3519; font-weight: 400; letter-spacing: .04em; }
+.section-icon circle:first-of-type { fill: var(--rose); }
+.section-icon { stroke: var(--berry); }
+.small, footer { color: var(--muted); }
+a { color: var(--berry); }
+
+/* Chunky, bouncy buttons. */
+a.map, nav a, .contact a, button, .overview-links a, .day-pager a, .rescue-actions a[href^="tel:"] {
+  border: 2px solid #f0d9a2;
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--berry);
+  box-shadow: 0 3px 0 #ecd193;
+  font-weight: 700;
+  transition: transform .12s ease, box-shadow .12s ease, background-color .16s ease;
+}
+a.map:hover, nav a:hover, .contact a:hover, button:hover, .overview-links a:hover { background: var(--rose); border-color: #ebc66a; transform: translateY(-1px); }
+a.map:active, nav a:active, .contact a:active, button:active, .overview-links a:active { transform: translateY(2px); box-shadow: 0 1px 0 #ecd193; background: #ffe89a; }
+.contact a, .day-pager a { border-radius: 18px; }
+.overview-links a { background: var(--surface); }
+.overview-links a[href*="pretrip"] { background: var(--banana); border-color: var(--banana-deep); color: #5a3519; box-shadow: 0 3px 0 var(--banana-deep); }
+.event a.map:not(.booking-link) { background: var(--surface); border-color: #f0d9a2; }
+a.booking-link { background: var(--banana); border-color: var(--banana-deep); color: #4a2c14; box-shadow: 0 3px 0 #c99212; }
+a.booking-link:hover { background: #ffdc5c; color: #4a2c14; }
+#reset { box-shadow: none; border-color: transparent; }
+
+/* Badges. */
+.booked { background: var(--leaf-soft); color: #3f7a34; border-radius: 999px; font-weight: 700; }
+.booked::before { content: "🍃 "; }
+.pending { background: #ffe7c2; border: 2px solid #f4bf73; color: #8a4512; border-radius: 999px; }
+.michelin { background: #ffe1e1; color: #a2434b; }
+.dashboard-task-count, .date-nav .day-pending { border-radius: 999px; background: #ffe7c2; color: #8a4512; }
+.dashboard-task-count.is-complete, .date-nav .day-pending.is-complete { background: var(--leaf-soft); color: #3f7a34; }
+
+/* Dashboard. */
+.trip-facts > span { border-radius: 20px; border: 2px solid transparent; }
+.trip-facts > span:nth-child(1) { background: #fff2c2; border-color: #f7df8f; }
+.trip-facts > span:nth-child(2) { background: var(--leaf-soft); border-color: #cfe6c0; }
+.trip-facts > span:nth-child(3) { background: #ffe5d4; border-color: #f6cdb0; }
+.trip-facts strong { color: #5a3519; }
+.stay-route li::before { width: 18px; height: 18px; left: calc(50% - 9px); top: -3px; background: var(--banana); border: 3px solid var(--berry); }
+.stay-route li:not(:last-child)::after { border-top: 3px dotted #c8a776; }
+.day-index { border-radius: 50%; background: var(--banana); color: #5a3519; font-weight: 700; box-shadow: 0 2px 0 var(--banana-deep); }
+.dashboard-days a { border-radius: 0; }
+.dashboard-days a:hover { background: var(--surface); }
+.dashboard-days a::after { content: "🍌"; font-size: 14px; opacity: .8; }
+
+/* Date tabs. */
+.date-nav a { border-radius: 20px; }
+.date-nav a[aria-current] { background: var(--berry); border-color: #6e3f1f; color: #fff8e6; box-shadow: 0 4px 0 #5e3518; }
+.date-nav a[aria-current] .day-pending { background: var(--banana); color: #5a3519; }
+
+/* Daily schedule: vine timeline with banana dots. */
+.dayhead { border-inline-start: 5px solid var(--banana); border-bottom: 2px dashed var(--line); }
+.daynum { color: var(--leaf); }
+.event::before { width: 2px; background: repeating-linear-gradient(#b6d9a3 0 6px, transparent 6px 11px); }
+.event::after { width: 11px; height: 11px; inset-inline-start: calc(var(--time-column) - 8px); border: 2px solid var(--berry); background: var(--paper); }
+.event:has(.event-actions)::after { background: var(--banana); }
+.event + .event { background: linear-gradient(var(--line), var(--line)) top right / calc(100% - var(--time-column) - var(--event-gap)) 1px no-repeat; }
+.time { color: var(--berry); }
+.day-route, .overnight, .evening-choice, #flights > div:not(.flight), .exchange-note, .packing-progress, .booking-progress, .pretrip-list .small { border-radius: 18px; }
+.overnight { background: var(--leaf-soft); }
+.overnight::before { content: "🌙"; }
+.geo-map { border-radius: 22px; border-width: 2px; }
+#vietnam-map img { border-radius: 20px; border-width: 2px; }
+
+/* Lists, checks and progress. */
+input[type=checkbox], .pretrip-list input, .pretrip-list .task-check input { accent-color: var(--berry); }
+#packing label.check:has(input:checked), #packing label.check:has(input:checked) { background: var(--leaf-soft); }
+.booking-filter, .packing-filter { border: 2px solid var(--line); border-radius: 16px; }
+.booking-filter:has(input:checked), .packing-filter:has(input:checked) { background: var(--rose); border-color: #ebc66a; }
+.booking-progress progress, #packing-meter { height: 12px; background: #f6e7c1; }
+progress::-webkit-progress-bar { background: #f6e7c1; }
+progress::-webkit-progress-value { background: linear-gradient(90deg, var(--banana), #f4a90f); }
+progress::-moz-progress-bar { background: linear-gradient(90deg, var(--banana), #f4a90f); }
+.completion-note { background: var(--leaf-soft); border-inline-start-color: var(--leaf); color: #3f6e33; border-radius: 14px; }
+.task-month-period { color: var(--berry); }
+.rescue-hotel { border: 2px solid var(--line); border-radius: 18px; }
+
+/* Bottom navigation. */
+.mobile-nav { background: var(--paper); border: 3px solid #f3dfae; border-bottom: 0; border-radius: 26px 26px 0 0; box-shadow: 0 -6px 18px rgb(139 85 48 / 8%); }
+.mobile-nav a { border: 0; border-radius: 18px; box-shadow: none; color: var(--muted); }
+.mobile-nav a:hover { transform: none; }
+.mobile-nav a[aria-current] { background: var(--banana); color: #5a3519; box-shadow: 0 3px 0 var(--banana-deep); }
+@media (max-width: 640px) {
+  main { border: 0; border-radius: 0; box-shadow: none; }
+  .mobile-nav { border-inline: 0; }
+  .cover-caption { padding-inline-end: 96px; }
+}
+
+/* Toast and dialog. */
+.copy-feedback { background: var(--berry); border-radius: 999px; box-shadow: 0 4px 0 #5e3518; }
+.copy-feedback::before { content: "🐵 "; }
+#place-copy-dialog { border: 3px solid #f3dfae; border-radius: 24px; }
+#place-copy-text { border: 2px solid var(--line); border-radius: 14px; }
+
+/* Footer monkey. */
+footer { flex-direction: column; align-items: center; text-align: center; }
+.monkey-bye { display: flex; align-items: center; gap: 12px; margin: 8px auto 0; padding: 10px 18px 10px 12px; border-radius: 999px; background: var(--paper); border: 2px solid var(--line); }
+.monkey-bye svg { width: 52px; height: 52px; flex-shrink: 0; transform-origin: 50% 90%; animation: monkey-nod 2.6s ease-in-out infinite; }
+.monkey-bye p { margin: 0; color: #5a3519; font-size: 15px; line-height: 1.4; text-align: start; }
+.monkey-bye small { display: block; color: var(--muted); font-size: 12px; }
+@keyframes monkey-nod {
+  0%, 100% { transform: rotate(-6deg); }
+  50% { transform: rotate(6deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .monkey-swing, .monkey-bye svg { animation: none; }
+  a.map, nav a, .contact a, button { transition: none; }
+}
+@media print { .monkey-swing, .monkey-bye { display: none; } }
+</style><svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="monkey-face" viewBox="0 0 100 100"><circle cx="17" cy="50" r="14" fill="#8a5a3b"/><circle cx="17" cy="50" r="8" fill="#f6cfa6"/><circle cx="83" cy="50" r="14" fill="#8a5a3b"/><circle cx="83" cy="50" r="8" fill="#f6cfa6"/><circle cx="50" cy="50" r="34" fill="#8a5a3b"/><path d="M43 19c2-9 12-9 13-1-4-3-9-3-13 1Z" fill="#8a5a3b"/><circle cx="40" cy="47" r="13" fill="#f6cfa6"/><circle cx="60" cy="47" r="13" fill="#f6cfa6"/><ellipse cx="50" cy="63" rx="24" ry="17" fill="#f6cfa6"/><circle cx="41" cy="47" r="4.3" fill="#2b1d14"/><circle cx="59" cy="47" r="4.3" fill="#2b1d14"/><circle cx="42.6" cy="45.3" r="1.5" fill="#fff"/><circle cx="60.6" cy="45.3" r="1.5" fill="#fff"/><ellipse cx="31" cy="59" rx="5" ry="3.2" fill="#f29a9a" opacity=".75"/><ellipse cx="69" cy="59" rx="5" ry="3.2" fill="#f29a9a" opacity=".75"/><circle cx="47" cy="58" r="1.4" fill="#5a3519"/><circle cx="53" cy="58" r="1.4" fill="#5a3519"/><path d="M42 64q8 8 16 0" fill="none" stroke="#2b1d14" stroke-width="2.6" stroke-linecap="round"/></symbol></defs></svg><a class="skip-link" href="#main-navigation">跳到行程導覽</a><main><span id="view-announcement" class="sr-only" role="status"></span><header id="top"><figure class="cover-photo"><img src="/assets/hoi-an-cover-800-22dc28e5.webp" srcset="/assets/hoi-an-cover-480-832c8fb0.webp 480w, /assets/hoi-an-cover-800-22dc28e5.webp 800w, /assets/hoi-an-cover-1200-fdaaa280.webp 1200w, /assets/hoi-an-cover-1600-630ce3f5.webp 1600w" sizes="(max-width: 640px) calc(100vw - 28px), (max-width: 840px) calc(100vw - 42px), 798px" alt="會安古城黃牆建築與河岸夕陽" width="1600" height="900" fetchpriority="high" loading="eager" decoding="async"><a href="https://vietnam.travel/things-to-do/holistic-wellness-hoi-an-beaches-and-resorts" target="_blank" rel="noopener noreferrer">Vietnam Tourism</a></figure><div class="cover-caption"><div class="monkey-swing" aria-hidden="true"><svg viewBox="0 0 100 170"><path d="M50 0v40" stroke="#5f9e4f" stroke-width="4" stroke-linecap="round"/><ellipse cx="42" cy="13" rx="9" ry="4.5" fill="#7cc36a" transform="rotate(-30 42 13)"/><ellipse cx="58" cy="27" rx="9" ry="4.5" fill="#7cc36a" transform="rotate(30 58 27)"/><path d="M40 152c-26 6-26-24-10-20" fill="none" stroke="#8a5a3b" stroke-width="5" stroke-linecap="round"/><ellipse cx="50" cy="140" rx="19" ry="21" fill="#8a5a3b"/><ellipse cx="50" cy="144" rx="11.5" ry="13" fill="#f6cfa6"/><path d="M50 40q16 12 14 38" fill="none" stroke="#8a5a3b" stroke-width="7" stroke-linecap="round"/><circle cx="50" cy="40" r="5.5" fill="#f6cfa6"/><use href="#monkey-face" x="18" y="66" width="64" height="64"/><path d="M68 140q14 4 16-8" fill="none" stroke="#8a5a3b" stroke-width="6" stroke-linecap="round"/><path d="M78 128c4-8 14-6 12 4-2 6-10 6-12-4Z" fill="#ffd43b" stroke="#c9961a" stroke-width="1.5"/></svg></div><p>VIETNAM · PRIVATE JOURNEY 2027</p><h1>峴港・會安</h1><div>2027.02.27 — 03.04</div></div></header><div id="overview"><section class="trip-dashboard"><h2>峴港・會安旅行總覽</h2><p class="small">2027/02/27（六）—03/04（四）</p><div class="trip-facts"><span>距離出發<strong id="departure-countdown">—</strong></span><span>旅行天數<strong>6 天</strong></span><span>住宿<strong>3 間</strong></span><span>待確認<strong id="dashboard-pending">—</strong></span></div><h3>旅行路線</h3><ol class="stay-route"><li><strong>峴港</strong><span>2 晚</span><small>02/27–03/01</small></li><li><strong>會安</strong><span>2 晚</span><small>03/01–03/03</small></li><li><strong>峴港</strong><span>1 晚</span><small>03/03–03/04</small></li></ol><h3>每日旅程</h3><div class="dashboard-days" id="dashboard-days"></div></section>
 <nav class="overview-links" aria-label="總覽快速跳轉">
   <a href="?view=booking#pretrip" data-itinerary-link>預約管理</a><a href="#flights">航班</a><a href="#exchange-note">換匯</a><a href="#vietnam-map">越南手繪地圖</a>
 </nav>
@@ -955,7 +1134,7 @@ progress::-moz-progress-bar { background: #547c60; border-radius: 999px; }
   <a rel="next">後一天 →</a>
 </nav>
 </div>
-<section id="packing"><h2>行李清單</h2><div class="packing-progress"><p id="progress" class="small" aria-live="polite"></p><progress id="packing-meter" aria-label="行李準備進度"></progress></div><label class="packing-filter"><input id="only-unpacked" type="checkbox">只顯示尚未準備<span id="packing-filter-count" class="filter-count" aria-hidden="true"></span></label><p id="packing-empty" class="completion-note" role="status" hidden>行李已全部準備完成。</p><div class="packing-group"><h3>證件與金錢 <span class="packing-group-count small"></span></h3><label class="check"><input type="checkbox" data-save="p1"><span>護照（入境時至少6個月效期）<br><small class="small">本趟請確認有效至2027/08/27或之後。<br>護照空白頁：至少 2 頁。</small></span></label><label class="check"><input type="checkbox" data-save="p2"><span>越南簽證／電子簽證列印與備份</span></label><label class="check"><input type="checkbox" data-save="p3"><span>電子機票及住宿確認資料（離線備份）</span></label><label class="check"><input type="checkbox" data-save="p5"><span>信用卡及備用現金</span></label></div><div class="packing-group"><h3>電子用品 <span class="packing-group-count small"></span></h3><label class="check"><input type="checkbox" data-save="p6"><span>手機、充電器、充電線</span></label><label class="check"><input type="checkbox" data-save="p7"><span>行動電源（隨身行李）</span></label><label class="check"><input type="checkbox" data-save="p8"><span>轉接插頭</span></label><label class="check"><input type="checkbox" data-save="p9"><span>eSIM／SIM 卡、離線地圖</span></label><label class="check"><input type="checkbox" data-save="p10"><span>相機、記憶卡與備用電池</span></label><label class="check"><input type="checkbox" data-save="p17"><span>小電風扇</span></label></div><div class="packing-group"><h3>衣物與日用品 <span class="packing-group-count small"></span></h3><label class="check"><input type="checkbox" data-save="p11"><span>輕便衣物、薄外套（巴拿山）</span></label><label class="check"><input type="checkbox" data-save="p12"><span>好走的鞋、海灘拖鞋</span></label><label class="check"><input type="checkbox" data-save="p13"><span>泳衣、帽子、太陽眼鏡</span></label><label class="check"><input type="checkbox" data-save="p14"><span>防曬、防蚊用品</span></label><label class="check"><input type="checkbox" data-save="p15"><span>雨傘或輕便雨衣</span></label><label class="check"><input type="checkbox" data-save="p16"><span>個人藥品、腸胃藥與盥洗用品</span></label></div><p><button id="reset" type="button">重設行李勾選</button> <button id="undo-packing" type="button" hidden>復原勾選</button></p><p class="small">勾選紀錄保存在此瀏覽器。換裝置不會同步。</p></section><footer><a id="return-to-dates" href="#date-navigation" hidden>回到日期選擇 ↑</a></footer><nav id="main-navigation" tabindex="-1" class="mobile-nav" aria-label="主要底部導覽"><a href="./" data-tab="overview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg><span>總覽</span></a><a href="?view=d1" data-tab="days"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4m8-4v4M4 11h16m-12 4h2m4 0h2m-8 3h2"/></svg><span>行程</span></a><a href="?view=booking" data-tab="booking"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 5 1.5 1.5L7 3.5M10 5h11M3 12h3m4 0h11M3 19h3m4 0h11"/></svg><span>待辦</span></a><a href="?view=packing" data-tab="packing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="15" rx="2"/><path d="M9 6V3h6v3M10 10v7m4-7v7M8 21v1m8-1v1"/></svg><span>行李</span></a><a href="?view=emergency" data-tab="emergency"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3 3 5-2.5 2.5a14 14 0 0 0 5 5L16 13l5 3-1 4c-.2.8-1 1.2-1.8 1C10 19.6 4.4 14 3 5.8c-.2-.8.2-1.6 1-1.8l4-1Z"/></svg><span>救援</span></a></nav></main><div class="copy-feedback" id="place-copy-status" role="status" hidden></div>
+<section id="packing"><h2>行李清單</h2><div class="packing-progress"><p id="progress" class="small" aria-live="polite"></p><progress id="packing-meter" aria-label="行李準備進度"></progress></div><label class="packing-filter"><input id="only-unpacked" type="checkbox">只顯示尚未準備<span id="packing-filter-count" class="filter-count" aria-hidden="true"></span></label><p id="packing-empty" class="completion-note" role="status" hidden>行李已全部準備完成。</p><div class="packing-group"><h3>證件與金錢 <span class="packing-group-count small"></span></h3><label class="check"><input type="checkbox" data-save="p1"><span>護照（入境時至少6個月效期）<br><small class="small">本趟請確認有效至2027/08/27或之後。<br>護照空白頁：至少 2 頁。</small></span></label><label class="check"><input type="checkbox" data-save="p2"><span>越南簽證／電子簽證列印與備份</span></label><label class="check"><input type="checkbox" data-save="p3"><span>電子機票及住宿確認資料（離線備份）</span></label><label class="check"><input type="checkbox" data-save="p5"><span>信用卡及備用現金</span></label></div><div class="packing-group"><h3>電子用品 <span class="packing-group-count small"></span></h3><label class="check"><input type="checkbox" data-save="p6"><span>手機、充電器、充電線</span></label><label class="check"><input type="checkbox" data-save="p7"><span>行動電源（隨身行李）</span></label><label class="check"><input type="checkbox" data-save="p8"><span>轉接插頭</span></label><label class="check"><input type="checkbox" data-save="p9"><span>eSIM／SIM 卡、離線地圖</span></label><label class="check"><input type="checkbox" data-save="p10"><span>相機、記憶卡與備用電池</span></label><label class="check"><input type="checkbox" data-save="p17"><span>小電風扇</span></label></div><div class="packing-group"><h3>衣物與日用品 <span class="packing-group-count small"></span></h3><label class="check"><input type="checkbox" data-save="p11"><span>輕便衣物、薄外套（巴拿山）</span></label><label class="check"><input type="checkbox" data-save="p12"><span>好走的鞋、海灘拖鞋</span></label><label class="check"><input type="checkbox" data-save="p13"><span>泳衣、帽子、太陽眼鏡</span></label><label class="check"><input type="checkbox" data-save="p14"><span>防曬、防蚊用品</span></label><label class="check"><input type="checkbox" data-save="p15"><span>雨傘或輕便雨衣</span></label><label class="check"><input type="checkbox" data-save="p16"><span>個人藥品、腸胃藥與盥洗用品</span></label></div><p><button id="reset" type="button">重設行李勾選</button> <button id="undo-packing" type="button" hidden>復原勾選</button></p><p class="small">勾選紀錄保存在此瀏覽器。換裝置不會同步。</p></section><footer><a id="return-to-dates" href="#date-navigation" hidden>回到日期選擇 ↑</a><div class="monkey-bye"><svg viewBox="0 0 100 100" aria-hidden="true"><use href="#monkey-face"/></svg><p>旅途愉快，一路香蕉滿滿！🍌<small>Chúc chuyến đi vui vẻ</small></p></div></footer><nav id="main-navigation" tabindex="-1" class="mobile-nav" aria-label="主要底部導覽"><a href="./" data-tab="overview"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/></svg><span>總覽</span></a><a href="?view=d1" data-tab="days"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4m8-4v4M4 11h16m-12 4h2m4 0h2m-8 3h2"/></svg><span>行程</span></a><a href="?view=booking" data-tab="booking"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 5 1.5 1.5L7 3.5M10 5h11M3 12h3m4 0h11M3 19h3m4 0h11"/></svg><span>待辦</span></a><a href="?view=packing" data-tab="packing"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="15" rx="2"/><path d="M9 6V3h6v3M10 10v7m4-7v7M8 21v1m8-1v1"/></svg><span>行李</span></a><a href="?view=emergency" data-tab="emergency"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 3 3 5-2.5 2.5a14 14 0 0 0 5 5L16 13l5 3-1 4c-.2.8-1 1.2-1.8 1C10 19.6 4.4 14 3 5.8c-.2-.8.2-1.6 1-1.8l4-1Z"/></svg><span>救援</span></a></nav></main><div class="copy-feedback" id="place-copy-status" role="status" hidden></div>
 <dialog id="place-copy-dialog" aria-labelledby="place-copy-title"><form method="dialog"><button type="submit">關閉</button></form><h2 id="place-copy-title">店名與地址</h2><p>長按下方文字即可複製</p><textarea id="place-copy-text" readonly aria-label="店名或地址"></textarea></dialog><script>
 const dates = [...document.querySelectorAll('[data-day]')];
 const tabs = [...document.querySelectorAll('[data-tab]')];
