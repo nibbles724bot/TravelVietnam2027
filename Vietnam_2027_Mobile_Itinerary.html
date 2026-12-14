@@ -1524,7 +1524,6 @@ for (const row of pretripList.children) {
 [...pretripList.children].sort((a,b) => a.dataset.deadline.localeCompare(b.dataset.deadline)).forEach(row => pretripList.append(row));
 const taskRows = [...pretripList.querySelectorAll('li')];
 const monthNotes = {
- '2026-12': '本月暫無需完成項目；餐廳、按摩、機場接送與椰子船於 2 月安排即可。',
  '2027-01': '辦理電子簽證，安排兩段跨城包車。',
  '2027-02': '處理預約與 eSIM；巴拿山門票可先看天氣，再決定線上或現場購票。',
  '2027-03': '旅途中再次確認隔日集合位置與預約內容。'
@@ -1542,7 +1541,6 @@ function currentPlanningMonth() {
  return parts.find(part => part.type === 'year').value + '-' + parts.find(part => part.type === 'month').value;
 }
 const planningMonths = new Set(taskRows.map(row => row.dataset.deadline.slice(0, 7)));
-if (currentPlanningMonth() <= '2027-03') planningMonths.add(currentPlanningMonth());
 const taskGroups = [...planningMonths].sort().map(month => {
  const rows = taskRows.filter(row => row.dataset.deadline.startsWith(month));
  const section = document.createElement('section');
