@@ -167,9 +167,9 @@
     "en": "Maximum weight: 23 kg per piece",
     "vi": "Trọng lượng tối đa: 23 kg/kiện"
   },
-  "航班依機票資料。各時間均為當地時間，越南比台灣慢一小時。": {
-    "en": "Flight details follow the tickets. All times are local; Vietnam is one hour behind Taiwan.",
-    "vi": "Thông tin chuyến bay theo vé đã đặt. Giờ hiển thị là giờ địa phương; Việt Nam chậm hơn Đài Loan một giờ."
+  "越南比台灣慢一小時。": {
+    "en": "Vietnam is one hour behind Taiwan.",
+    "vi": "Việt Nam chậm hơn Đài Loan một giờ."
   },
   "換匯小提醒": {
     "en": "Currency notes",
