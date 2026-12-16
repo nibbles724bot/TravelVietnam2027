@@ -1,0 +1,590 @@
+{
+  "DAY 04 · 03/02（二）": {
+    "en": "DAY 04 · 03/02 (Tue)",
+    "vi": "NGÀY 04 · 02/03 (Thứ Ba)"
+  },
+  "古城・椰林・稻田與海": {
+    "en": "Old Town · Coconut groves, rice fields and the sea",
+    "vi": "Phố cổ · Rừng dừa, đồng lúa và biển"
+  },
+  "步行＋Grab；": {
+    "en": "Walking + Grab; ",
+    "vi": "Đi bộ + Grab; "
+  },
+  "椰子船及按摩待預約": {
+    "en": "Basket boat ride and massage reservations pending",
+    "vi": "Chưa đặt thuyền thúng và mát-xa"
+  },
+  "☀️ 會安 21–28°C｜椰子船與海灘日照強；海水約 24°C，風浪偏大。": {
+    "en": "☀️ Hoi An 21–28°C | Strong sun during the basket boat ride and at the beach; sea temperature around 24°C, with stronger winds and waves.",
+    "vi": "☀️ Hội An 21–28°C | Nắng gắt khi đi thuyền thúng và ở bãi biển; nước biển khoảng 24°C, gió và sóng khá mạnh."
+  },
+  "會安古城與海岸": {
+    "en": "Hoi An Old Town and coast",
+    "vi": "Phố cổ Hội An và bờ biển"
+  },
+  "會安古城概略範圍": {
+    "en": "Approximate extent of Hoi An Old Town",
+    "vi": "Phạm vi tương đối của phố cổ Hội An"
+  },
+  "會安古城・概略範圍": {
+    "en": "Hoi An Old Town · Approximate extent",
+    "vi": "Phố cổ Hội An · Phạm vi tương đối"
+  },
+  "↑ 北": {
+    "en": "↑ North",
+    "vi": "↑ Bắc"
+  },
+  "秋盆河": {
+    "en": "Thu Bon River",
+    "vi": "Sông Thu Bồn"
+  },
+  "南海": {
+    "en": "South China Sea",
+    "vi": "Biển Đông"
+  },
+  "會安古城與海岸地標": {
+    "en": "Landmarks in Hoi An Old Town and along the coast",
+    "vi": "Các địa điểm nổi bật ở phố cổ Hội An và ven biển"
+  },
+  "安邦海灘": {
+    "en": "An Bang Beach",
+    "vi": "Bãi biển An Bàng"
+  },
+  "稻田咖啡": {
+    "en": "Rice field café",
+    "vi": "Cà phê giữa đồng lúa"
+  },
+  "迦南島椰子船": {
+    "en": "Cam Thanh coconut basket boats",
+    "vi": "Thuyền thúng rừng dừa Cẩm Thanh"
+  },
+  "古城・日本橋": {
+    "en": "Old Town · Japanese Covered Bridge",
+    "vi": "Phố cổ · Chùa Cầu"
+  },
+  "跳到時間表 ↓": {
+    "en": "Jump to schedule ↓",
+    "vi": "Đến lịch trình ↓"
+  },
+  "開啟每日景點 Google 地圖 ↗": {
+    "en": "Open today's sights in Google Maps ↗",
+    "vi": "Mở các điểm tham quan trong ngày trên Google Maps ↗"
+  },
+  "每日導航・選擇下一段": {
+    "en": "Daily directions · Choose the next leg",
+    "vi": "Chỉ đường trong ngày · Chọn chặng tiếp theo"
+  },
+  "古城散步": {
+    "en": "Old Town walk",
+    "vi": "Dạo phố cổ"
+  },
+  "Laluna → 日本橋": {
+    "en": "Laluna → Japanese Covered Bridge",
+    "vi": "Laluna → Chùa Cầu"
+  },
+  "在 Google 地圖開啟古城散步的步行路線": {
+    "en": "Open walking directions for the Old Town walk in Google Maps",
+    "vi": "Mở chỉ đường đi bộ dạo phố cổ trên Google Maps"
+  },
+  "步行路線 ↗": {
+    "en": "Walking directions ↗",
+    "vi": "Chỉ đường đi bộ ↗"
+  },
+  "椰林、稻田與海灘": {
+    "en": "Coconut groves, rice fields and beach",
+    "vi": "Rừng dừa, đồng lúa và bãi biển"
+  },
+  "日本橋 → 椰子船 → 稻田咖啡 → 安邦海灘": {
+    "en": "Japanese Covered Bridge → Basket boats → Rice field café → An Bang Beach",
+    "vi": "Chùa Cầu → Thuyền thúng → Cà phê giữa đồng lúa → Bãi biển An Bàng"
+  },
+  "在 Google 地圖開啟椰林、稻田與海灘的開車路線": {
+    "en": "Open driving directions for the coconut groves, rice fields and beach in Google Maps",
+    "vi": "Mở chỉ đường lái xe đến rừng dừa, đồng lúa và bãi biển trên Google Maps"
+  },
+  "開車路線 ↗": {
+    "en": "Driving directions ↗",
+    "vi": "Chỉ đường lái xe ↗"
+  },
+  "按摩與晚餐": {
+    "en": "Massage and dinner",
+    "vi": "Mát-xa và ăn tối"
+  },
+  "安邦海灘 → La Spa → Bale Well → Song Leather → Laluna": {
+    "en": "An Bang Beach → La Spa → Bale Well → Song Leather → Laluna",
+    "vi": "Bãi biển An Bàng → La Spa → Bale Well → Song Leather → Laluna"
+  },
+  "在 Google 地圖開啟按摩與晚餐的開車路線": {
+    "en": "Open driving directions for massage and dinner in Google Maps",
+    "vi": "Mở chỉ đường lái xe đi mát-xa và ăn tối trên Google Maps"
+  },
+  "交通時間參考": {
+    "en": "Travel time guide",
+    "vi": "Thời gian di chuyển tham khảo"
+  },
+  "距離・車程・建議預留": {
+    "en": "Distance · Driving time · Suggested allowance",
+    "vi": "Quãng đường · Thời gian đi xe · Thời gian nên dự trù"
+  },
+  "第 4 天交通時間參考": {
+    "en": "Day 4 travel time guide",
+    "vi": "Thời gian di chuyển tham khảo ngày 4"
+  },
+  "路段": {
+    "en": "Route",
+    "vi": "Chặng đường"
+  },
+  "約距離": {
+    "en": "Approx. distance",
+    "vi": "Quãng đường ước tính"
+  },
+  "約車程": {
+    "en": "Approx. driving time",
+    "vi": "Thời gian đi xe ước tính"
+  },
+  "建議預留": {
+    "en": "Suggested allowance",
+    "vi": "Thời gian nên dự trù"
+  },
+  "椰子船 → 稻田咖啡": {
+    "en": "Basket boats → Rice field café",
+    "vi": "Thuyền thúng → Cà phê giữa đồng lúa"
+  },
+  "7 分": {
+    "en": "7 min",
+    "vi": "7 phút"
+  },
+  "20 分": {
+    "en": "20 min",
+    "vi": "20 phút"
+  },
+  "稻田咖啡 → 安邦海灘": {
+    "en": "Rice field café → An Bang Beach",
+    "vi": "Cà phê giữa đồng lúa → Bãi biển An Bàng"
+  },
+  "10 分": {
+    "en": "10 min",
+    "vi": "10 phút"
+  },
+  "日本橋・古城晨間攝影": {
+    "en": "Japanese Covered Bridge · Morning photos in the Old Town",
+    "vi": "Chùa Cầu · Chụp ảnh phố cổ buổi sáng"
+  },
+  "清晨慢逛古城、拍攝日本橋。09:30 離開古城，前往椰子船碼頭。": {
+    "en": "Stroll through the Old Town in the early morning and photograph the Japanese Covered Bridge. Leave the Old Town at 09:30 for the basket boat dock.",
+    "vi": "Thong thả dạo phố cổ vào sáng sớm và chụp ảnh Chùa Cầu. Rời phố cổ lúc 09:30 để đến bến thuyền thúng."
+  },
+  "地圖 ↗": {
+    "en": "Map ↗",
+    "vi": "Bản đồ ↗"
+  },
+  "搭 Grab 前往椰子船碼頭": {
+    "en": "Take Grab to the basket boat dock",
+    "vi": "Đi Grab đến bến thuyền thúng"
+  },
+  "預留交通與集合時間，依船家提供的集合點下車。": {
+    "en": "Allow time for travel and meeting up. Get off at the meeting point provided by the boat operator.",
+    "vi": "Dự trù thời gian di chuyển và tập trung. Xuống xe tại điểm hẹn do bên thuyền cung cấp."
+  },
+  "搭圓形竹籃船穿梭水椰林，體驗會安水鄉風景。": {
+    "en": "Ride a round bamboo basket boat through the nipa palm groves and experience Hoi An's waterways.",
+    "vi": "Đi thuyền thúng tre tròn len qua rừng dừa nước, ngắm cảnh sông nước Hội An."
+  },
+  "待預約｜提早用 WhatsApp 預約，3/1 再確認": {
+    "en": "Reservation pending | Book ahead via WhatsApp and reconfirm on 3/1",
+    "vi": "Chưa đặt | Đặt trước qua WhatsApp và xác nhận lại vào 01/03"
+  },
+  "WhatsApp 聯絡船家↗": {
+    "en": "Contact the boat operator on WhatsApp ↗",
+    "vi": "Liên hệ bên thuyền qua WhatsApp ↗"
+  },
+  "午餐・稻田咖啡": {
+    "en": "Lunch · Rice field café",
+    "vi": "Ăn trưa · Cà phê giữa đồng lúa"
+  },
+  "12:00 午餐，13:00 喝咖啡、欣賞稻田與拍照；13:55 左右出發前往海灘。餐點依現場菜單。": {
+    "en": "Lunch at 12:00; coffee, rice field views and photos at 13:00. Leave for the beach around 13:55. Choose food from the menu available on site.",
+    "vi": "Ăn trưa lúc 12:00; uống cà phê, ngắm đồng lúa và chụp ảnh lúc 13:00. Khoảng 13:55 khởi hành ra bãi biển. Chọn món theo thực đơn tại quán."
+  },
+  "餐廳與菜單 ↗": {
+    "en": "Restaurant and menu ↗",
+    "vi": "Nhà hàng và thực đơn ↗"
+  },
+  "14:15–16:00｜會安近郊的海灘，適合看海與散步。16:00 離開，前往 La Spa Hoi An。": {
+    "en": "14:15–16:00 | A beach on the outskirts of Hoi An, ideal for sea views and a stroll. Leave at 16:00 for La Spa Hoi An.",
+    "vi": "14:15–16:00 | Bãi biển ở ngoại ô Hội An, thích hợp ngắm biển và đi dạo. Rời đi lúc 16:00 để đến La Spa Hoi An."
+  },
+  "離開安邦海灘": {
+    "en": "Leave An Bang Beach",
+    "vi": "Rời bãi biển An Bàng"
+  },
+  "預留交通緩衝，前往 La Spa；保留司機聯絡方式，方便安排接送。": {
+    "en": "Allow extra travel time to La Spa. Keep the driver's contact details to arrange pickup and drop-off.",
+    "vi": "Dự trù thêm thời gian di chuyển đến La Spa; lưu số liên lạc của tài xế để thuận tiện sắp xếp đưa đón."
+  },
+  "按摩": {
+    "en": "Massage",
+    "vi": "Mát-xa"
+  },
+  "待預約": {
+    "en": "Reservation pending",
+    "vi": "Chưa đặt"
+  },
+  "官方預約（三天前）↗": {
+    "en": "Book on the official website (3 days ahead) ↗",
+    "vi": "Đặt qua trang chính thức (trước 3 ngày) ↗"
+  },
+  "古城晚餐、河岸散步": {
+    "en": "Dinner in the Old Town and a riverside walk",
+    "vi": "Ăn tối ở phố cổ và dạo bên sông"
+  },
+  "越南煎餅、烤肉米紙捲": {
+    "en": "Vietnamese crispy pancakes and grilled meat rice paper rolls",
+    "vi": "Bánh xèo và thịt nướng cuốn bánh tráng"
+  },
+  "把酥脆的煎餅、烤肉和香草包進米紙，適合兩人一起吃。": {
+    "en": "Wrap crispy pancakes, grilled meat and herbs in rice paper—a meal well suited to sharing between two.",
+    "vi": "Cuốn bánh xèo giòn, thịt nướng và rau thơm trong bánh tráng, thích hợp cho hai người cùng thưởng thức."
+  },
+  "地址：51 Trần Hưng Đạo": {
+    "en": "Address: 51 Trần Hưng Đạo",
+    "vi": "Địa chỉ: 51 Trần Hưng Đạo"
+  },
+  "皮拖鞋取件・古城散步": {
+    "en": "Pick up leather sandals · Old Town walk",
+    "vi": "Nhận dép da · Dạo phố cổ"
+  },
+  "依與 Song Leather 約定的時間試穿取件，現場確認尺寸與穿著感受。": {
+    "en": "Try on and collect your sandals at the time agreed with Song Leather. Check the fit and comfort in person.",
+    "vi": "Đến thử và nhận dép theo giờ đã hẹn với Song Leather; kiểm tra kích cỡ và độ thoải mái tại cửa hàng."
+  },
+  "今晚住宿：Laluna Hoi An Riverside Hotel & Spa": {
+    "en": "Tonight's stay: Laluna Hoi An Riverside Hotel & Spa",
+    "vi": "Nơi nghỉ tối nay: Laluna Hoi An Riverside Hotel & Spa"
+  },
+  "已訂": {
+    "en": "Booked",
+    "vi": "Đã đặt"
+  },
+  "查看 Laluna Hoi An Riverside Hotel & Spa 的地圖": {
+    "en": "View Laluna Hoi An Riverside Hotel & Spa on the map",
+    "vi": "Xem Laluna Hoi An Riverside Hotel & Spa trên bản đồ"
+  },
+  "DAY 05 · 03/03（三）": {
+    "en": "DAY 05 · 03/03 (Wed)",
+    "vi": "NGÀY 05 · 03/03 (Thứ Tư)"
+  },
+  "山茶半島・海景咖啡": {
+    "en": "Son Tra Peninsula · Coffee with a sea view",
+    "vi": "Bán đảo Sơn Trà · Cà phê ngắm biển"
+  },
+  "建議包車跨城＋市區叫車": {
+    "en": "Private car recommended between cities + ride-hailing in town",
+    "vi": "Nên thuê xe riêng đi giữa hai thành phố + gọi xe trong nội thành"
+  },
+  "🌤️ 峴港 20–27°C｜山茶半島風大、日照強，注意防曬。": {
+    "en": "🌤️ Da Nang 20–27°C | Son Tra Peninsula is windy with strong sun; use sun protection.",
+    "vi": "🌤️ Đà Nẵng 20–27°C | Bán đảo Sơn Trà nhiều gió, nắng gắt; chú ý chống nắng."
+  },
+  "峴港與山茶半島": {
+    "en": "Da Nang and Son Tra Peninsula",
+    "vi": "Đà Nẵng và bán đảo Sơn Trà"
+  },
+  "韓江": {
+    "en": "Han River",
+    "vi": "Sông Hàn"
+  },
+  "峴港與山茶半島地標": {
+    "en": "Landmarks in Da Nang and on Son Tra Peninsula",
+    "vi": "Các địa điểm nổi bật ở Đà Nẵng và bán đảo Sơn Trà"
+  },
+  "靈應寺": {
+    "en": "Linh Ung Pagoda",
+    "vi": "Chùa Linh Ứng"
+  },
+  "voco 飯店": {
+    "en": "voco hotel",
+    "vi": "Khách sạn voco"
+  },
+  "會安到峴港": {
+    "en": "Hoi An to Da Nang",
+    "vi": "Từ Hội An đến Đà Nẵng"
+  },
+  "Laluna → voco 飯店寄放行李": {
+    "en": "Laluna → Leave luggage at voco hotel",
+    "vi": "Laluna → Gửi hành lý tại khách sạn voco"
+  },
+  "在 Google 地圖開啟會安到峴港的開車路線": {
+    "en": "Open driving directions from Hoi An to Da Nang in Google Maps",
+    "vi": "Mở chỉ đường lái xe từ Hội An đến Đà Nẵng trên Google Maps"
+  },
+  "山茶半島與晚餐": {
+    "en": "Son Tra Peninsula and dinner",
+    "vi": "Bán đảo Sơn Trà và ăn tối"
+  },
+  "voco 飯店 → 靈應寺 → Sơn Trà Marina → voco 入住與泳池 → 美溪沙灘 → Thìa Gỗ": {
+    "en": "voco hotel → Linh Ung Pagoda → Sơn Trà Marina → voco check-in and pool → My Khe Beach → Thìa Gỗ",
+    "vi": "Khách sạn voco → Chùa Linh Ứng → Sơn Trà Marina → Nhận phòng và bơi tại voco → Bãi biển Mỹ Khê → Thìa Gỗ"
+  },
+  "在 Google 地圖開啟山茶半島與晚餐的開車路線": {
+    "en": "Open driving directions for Son Tra Peninsula and dinner in Google Maps",
+    "vi": "Mở chỉ đường lái xe tham quan bán đảo Sơn Trà và đi ăn tối trên Google Maps"
+  },
+  "第 5 天交通時間參考": {
+    "en": "Day 5 travel time guide",
+    "vi": "Thời gian di chuyển tham khảo ngày 5"
+  },
+  "42 分": {
+    "en": "42 min",
+    "vi": "42 phút"
+  },
+  "60 分": {
+    "en": "60 min",
+    "vi": "60 phút"
+  },
+  "voco → 靈應寺": {
+    "en": "voco → Linh Ung Pagoda",
+    "vi": "voco → Chùa Linh Ứng"
+  },
+  "16 分": {
+    "en": "16 min",
+    "vi": "16 phút"
+  },
+  "25 分": {
+    "en": "25 min",
+    "vi": "25 phút"
+  },
+  "靈應寺 → Marina": {
+    "en": "Linh Ung Pagoda → Marina",
+    "vi": "Chùa Linh Ứng → Marina"
+  },
+  "8 分": {
+    "en": "8 min",
+    "vi": "8 phút"
+  },
+  "15 分": {
+    "en": "15 min",
+    "vi": "15 phút"
+  },
+  "飯店早餐": {
+    "en": "Breakfast at the hotel",
+    "vi": "Ăn sáng tại khách sạn"
+  },
+  "享用早餐後整理行李。": {
+    "en": "Have breakfast, then pack your luggage.",
+    "vi": "Ăn sáng rồi sắp xếp hành lý."
+  },
+  "退房・必要時取皮拖鞋": {
+    "en": "Check out · Pick up leather sandals if needed",
+    "vi": "Trả phòng · Nhận dép da nếu cần"
+  },
+  "若前一晚尚未取件，先依與 Song Leather 約定的時間取件，再前往峴港。": {
+    "en": "If you did not collect your sandals last night, pick them up at the time agreed with Song Leather before heading to Da Nang.",
+    "vi": "Nếu chưa nhận dép tối qua, đến nhận theo giờ đã hẹn với Song Leather rồi mới đi Đà Nẵng."
+  },
+  "抵達峴港・飯店寄放行李": {
+    "en": "Arrive in Da Nang · Leave luggage at the hotel",
+    "vi": "Đến Đà Nẵng · Gửi hành lý tại khách sạn"
+  },
+  "先到 voco Ma Belle Danang 寄放行李，下午再辦理入住。": {
+    "en": "Leave your luggage at voco Ma Belle Danang first, then return to check in during the afternoon.",
+    "vi": "Gửi hành lý tại voco Ma Belle Danang trước, chiều quay lại làm thủ tục nhận phòng."
+  },
+  "峴港午餐": {
+    "en": "Lunch in Da Nang",
+    "vi": "Ăn trưa ở Đà Nẵng"
+  },
+  "在市區用餐，再前往山茶半島。": {
+    "en": "Have lunch in the city before heading to Son Tra Peninsula.",
+    "vi": "Ăn trưa trong thành phố rồi đến bán đảo Sơn Trà."
+  },
+  "山茶半島靈應寺": {
+    "en": "Linh Ung Pagoda on Son Tra Peninsula",
+    "vi": "Chùa Linh Ứng trên bán đảo Sơn Trà"
+  },
+  "山茶半島的白色觀音地標，可眺望海岸與峴港市景。": {
+    "en": "The landmark white Guanyin statue on Son Tra Peninsula, with sweeping views of the coast and Da Nang.",
+    "vi": "Tượng Quan Âm trắng nổi bật trên bán đảo Sơn Trà, từ đây có thể ngắm bờ biển và toàn cảnh Đà Nẵng."
+  },
+  "Sơn Trà Marina 海景咖啡": {
+    "en": "Sơn Trà Marina · Coffee with a sea view",
+    "vi": "Sơn Trà Marina · Cà phê ngắm biển"
+  },
+  "海邊咖啡停留點，適合欣賞港灣景色與拍照。": {
+    "en": "A seaside café stop for harbor views and photos.",
+    "vi": "Điểm dừng cà phê ven biển, thích hợp ngắm cảnh bến cảng và chụp ảnh."
+  },
+  "voco 飯店入住": {
+    "en": "Check in at voco hotel",
+    "vi": "Nhận phòng tại khách sạn voco"
+  },
+  "voco Ma Belle Danang by IHG｜目標 15:30–16:00 返回飯店辦理入住。": {
+    "en": "voco Ma Belle Danang by IHG | Aim to return to the hotel and check in between 15:30 and 16:00.",
+    "vi": "voco Ma Belle Danang by IHG | Dự kiến quay lại khách sạn làm thủ tục nhận phòng trong khoảng 15:30–16:00."
+  },
+  "頂樓泳池・海景休息": {
+    "en": "Rooftop pool · Relax with sea views",
+    "vi": "Hồ bơi trên mái · Thư giãn ngắm biển"
+  },
+  "留在飯店享受泳池與海景，放慢最後一晚的步調。": {
+    "en": "Enjoy the hotel pool and sea views, and take your final evening at a relaxed pace.",
+    "vi": "Ở lại khách sạn tận hưởng hồ bơi và cảnh biển, thong thả trong đêm cuối của chuyến đi."
+  },
+  "美溪沙灘散步": {
+    "en": "Walk along My Khe Beach",
+    "vi": "Dạo bãi biển Mỹ Khê"
+  },
+  "細白沙灘與開闊海岸，是峴港代表性的度假海灘。峴港觀光局介紹其曾獲 Forbes 選入全球六大美麗沙灘。": {
+    "en": "A signature Da Nang resort beach with fine white sand and a wide, open coastline. Da Nang Tourism says Forbes once named it one of the world's six most beautiful beaches.",
+    "vi": "Bãi biển nghỉ dưỡng tiêu biểu của Đà Nẵng, với cát trắng mịn và bờ biển rộng thoáng. Theo cơ quan du lịch Đà Nẵng, Forbes từng bình chọn nơi đây vào sáu bãi biển đẹp nhất thế giới."
+  },
+  "峴港觀光局介紹 ↗": {
+    "en": "Da Nang Tourism information ↗",
+    "vi": "Giới thiệu của cơ quan du lịch Đà Nẵng ↗"
+  },
+  "晚餐｜Thìa Gỗ": {
+    "en": "Dinner | Thìa Gỗ",
+    "vi": "Ăn tối | Thìa Gỗ"
+  },
+  "米其林必比登推薦": {
+    "en": "Michelin Bib Gourmand",
+    "vi": "Được Michelin trao danh hiệu Bib Gourmand"
+  },
+  "今晚住宿：voco Ma Belle Danang by IHG": {
+    "en": "Tonight's stay: voco Ma Belle Danang by IHG",
+    "vi": "Nơi nghỉ tối nay: voco Ma Belle Danang by IHG"
+  },
+  "查看 voco Ma Belle Danang by IHG 的地圖": {
+    "en": "View voco Ma Belle Danang by IHG on the map",
+    "vi": "Xem voco Ma Belle Danang by IHG trên bản đồ"
+  },
+  "天候不佳：取消山茶半島，改市區咖啡或 SPA。": {
+    "en": "Bad weather: skip Son Tra Peninsula and visit a city café or spa instead.",
+    "vi": "Nếu thời tiết xấu: bỏ lịch đi bán đảo Sơn Trà, thay bằng cà phê hoặc spa trong thành phố."
+  },
+  "DAY 06 · 03/04（四）": {
+    "en": "DAY 06 · 03/04 (Thu)",
+    "vi": "NGÀY 06 · 04/03 (Thứ Năm)"
+  },
+  "城市咖啡・返台": {
+    "en": "City cafés · Return to Taiwan",
+    "vi": "Cà phê trong thành phố · Về Đài Loan"
+  },
+  "市區叫車，預留塞車時間": {
+    "en": "Use ride-hailing in town and allow for traffic",
+    "vi": "Gọi xe trong nội thành, dự trù thời gian kẹt xe"
+  },
+  "☀️ 峴港 21–27°C｜晚上抵達桃園約 15–20°C，外套放隨身行李。": {
+    "en": "☀️ Da Nang 21–27°C | Around 15–20°C on arrival in Taoyuan tonight; keep a jacket in your carry-on.",
+    "vi": "☀️ Đà Nẵng 21–27°C | Khi đến Đào Viên tối nay, nhiệt độ khoảng 15–20°C; để áo khoác trong hành lý xách tay."
+  },
+  "美溪與峴港機場": {
+    "en": "My Khe and Da Nang Airport",
+    "vi": "Mỹ Khê và sân bay Đà Nẵng"
+  },
+  "美溪與峴港機場地標": {
+    "en": "Landmarks around My Khe and Da Nang Airport",
+    "vi": "Các địa điểm nổi bật ở Mỹ Khê và sân bay Đà Nẵng"
+  },
+  "峴港機場": {
+    "en": "Da Nang Airport",
+    "vi": "Sân bay Đà Nẵng"
+  },
+  "Cửa Ngõ 美溪店": {
+    "en": "Cửa Ngõ My Khe branch",
+    "vi": "Cửa Ngõ chi nhánh Mỹ Khê"
+  },
+  "美溪咖啡與午餐": {
+    "en": "Coffee and lunch in My Khe",
+    "vi": "Cà phê và ăn trưa ở Mỹ Khê"
+  },
+  "voco 飯店 → Cửa Ngõ 美溪分店 → Bếp Cuốn → 飯店": {
+    "en": "voco hotel → Cửa Ngõ My Khe branch → Bếp Cuốn → Hotel",
+    "vi": "Khách sạn voco → Cửa Ngõ chi nhánh Mỹ Khê → Bếp Cuốn → Khách sạn"
+  },
+  "在 Google 地圖開啟美溪咖啡與午餐的開車路線": {
+    "en": "Open driving directions for coffee and lunch in My Khe in Google Maps",
+    "vi": "Mở chỉ đường lái xe đi uống cà phê và ăn trưa ở Mỹ Khê trên Google Maps"
+  },
+  "前往機場": {
+    "en": "Head to the airport",
+    "vi": "Đến sân bay"
+  },
+  "voco 飯店 → 峴港機場第二航廈": {
+    "en": "voco hotel → Da Nang Airport Terminal 2",
+    "vi": "Khách sạn voco → Nhà ga T2 sân bay Đà Nẵng"
+  },
+  "在 Google 地圖開啟前往機場的開車路線": {
+    "en": "Open driving directions to the airport in Google Maps",
+    "vi": "Mở chỉ đường lái xe đến sân bay trên Google Maps"
+  },
+  "第 6 天交通時間參考": {
+    "en": "Day 6 travel time guide",
+    "vi": "Thời gian di chuyển tham khảo ngày 6"
+  },
+  "voco → 峴港機場": {
+    "en": "voco → Da Nang Airport",
+    "vi": "voco → Sân bay Đà Nẵng"
+  },
+  "14 分": {
+    "en": "14 min",
+    "vi": "14 phút"
+  },
+  "40 分": {
+    "en": "40 min",
+    "vi": "40 phút"
+  },
+  "早餐、整理行李": {
+    "en": "Breakfast and packing",
+    "vi": "Ăn sáng và sắp xếp hành lý"
+  },
+  "退房、Cửa Ngõ Café 美溪分店": {
+    "en": "Check out · Cửa Ngõ Café My Khe branch",
+    "vi": "Trả phòng · Cửa Ngõ Café chi nhánh Mỹ Khê"
+  },
+  "土色拱門與花磚｜02 Trần Bạch Đằng": {
+    "en": "Earth-toned arches and patterned tiles | 02 Trần Bạch Đằng",
+    "vi": "Vòm màu đất và gạch hoa | 02 Trần Bạch Đằng"
+  },
+  "午餐｜Bếp Cuốn": {
+    "en": "Lunch | Bếp Cuốn",
+    "vi": "Ăn trưa | Bếp Cuốn"
+  },
+  "米其林指南入選": {
+    "en": "Listed in the Michelin Guide",
+    "vi": "Có tên trong Cẩm nang Michelin"
+  },
+  "鮮春捲和蝦餃": {
+    "en": "Fresh spring rolls and shrimp dumplings",
+    "vi": "Gỏi cuốn và há cảo tôm"
+  },
+  "返回飯店休息": {
+    "en": "Return to the hotel to rest",
+    "vi": "Về khách sạn nghỉ ngơi"
+  },
+  "午餐後回 voco Ma Belle Danang 大廳休息、整理隨身物品，14:15 取行李出發。": {
+    "en": "After lunch, relax in the voco Ma Belle Danang lobby and organize your carry-on belongings. Collect your luggage and leave at 14:15.",
+    "vi": "Sau bữa trưa, về sảnh voco Ma Belle Danang nghỉ ngơi và sắp xếp đồ xách tay; lấy hành lý và khởi hành lúc 14:15."
+  },
+  "取行李、前往機場": {
+    "en": "Collect luggage and head to the airport",
+    "vi": "Lấy hành lý và đến sân bay"
+  },
+  "抵達機場、辦理登機": {
+    "en": "Arrive at the airport and check in",
+    "vi": "Đến sân bay và làm thủ tục chuyến bay"
+  },
+  "峴港起飛｜JX704": {
+    "en": "Depart Da Nang | JX704",
+    "vi": "Khởi hành từ Đà Nẵng | JX704"
+  },
+  "抵達桃園": {
+    "en": "Arrive in Taoyuan",
+    "vi": "Đến Đào Viên"
+  },
+  "台灣時間": {
+    "en": "Taiwan time",
+    "vi": "Giờ Đài Loan"
+  }
+}

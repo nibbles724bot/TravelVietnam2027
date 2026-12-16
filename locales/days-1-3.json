@@ -1,0 +1,642 @@
+{
+  "DAY 01 · 02/27（六）": {
+    "en": "DAY 01 · 02/27 (Sat)",
+    "vi": "NGÀY 01 · 27/02 (Thứ Bảy)"
+  },
+  "初見峴港": {
+    "en": "First Impressions of Da Nang",
+    "vi": "Lần đầu đến Đà Nẵng"
+  },
+  "機場接送待安排": {
+    "en": "Airport transfer to be arranged",
+    "vi": "Chưa sắp xếp xe đưa đón sân bay"
+  },
+  "☀️ 峴港 20–26°C｜晚上海邊微涼，按摩後回飯店帶件薄外套。": {
+    "en": "☀️ Da Nang 20–26°C | The coast is a little cool at night; bring a light jacket for the trip back to the hotel after your massage.",
+    "vi": "☀️ Đà Nẵng 20–26°C | Ven biển hơi se lạnh vào buổi tối; mang áo khoác mỏng để về khách sạn sau khi mát-xa."
+  },
+  "峴港海岸": {
+    "en": "Da Nang Coast",
+    "vi": "Bờ biển Đà Nẵng"
+  },
+  "↑ 北": {
+    "en": "↑ North",
+    "vi": "↑ Bắc"
+  },
+  "韓江": {
+    "en": "Han River",
+    "vi": "Sông Hàn"
+  },
+  "南海": {
+    "en": "South China Sea",
+    "vi": "Biển Đông"
+  },
+  "峴港海岸地標": {
+    "en": "Da Nang coastal landmarks",
+    "vi": "Các địa danh ven biển Đà Nẵng"
+  },
+  "峴港機場": {
+    "en": "Da Nang Airport",
+    "vi": "Sân bay Đà Nẵng"
+  },
+  "4U 海鮮餐廳": {
+    "en": "4U Seafood Restaurant",
+    "vi": "Nhà hàng hải sản 4U"
+  },
+  "跳到時間表 ↓": {
+    "en": "Skip to the schedule ↓",
+    "vi": "Đến lịch trình ↓"
+  },
+  "開啟每日景點 Google 地圖 ↗": {
+    "en": "Open today’s sights in Google Maps ↗",
+    "vi": "Mở các điểm tham quan trong ngày trên Google Maps ↗"
+  },
+  "每日導航・選擇下一段": {
+    "en": "Daily navigation · Choose the next leg",
+    "vi": "Chỉ đường trong ngày · Chọn chặng tiếp theo"
+  },
+  "抵達峴港": {
+    "en": "Arrive in Da Nang",
+    "vi": "Đến Đà Nẵng"
+  },
+  "機場 → 飯店 → 海鮮晚餐 → Luxury Herbal Spa → 飯店": {
+    "en": "Airport → Hotel → Seafood dinner → Luxury Herbal Spa → Hotel",
+    "vi": "Sân bay → Khách sạn → Bữa tối hải sản → Luxury Herbal Spa → Khách sạn"
+  },
+  "在 Google 地圖開啟抵達峴港的開車路線": {
+    "en": "Open the Da Nang arrival driving route in Google Maps",
+    "vi": "Mở lộ trình lái xe khi đến Đà Nẵng trên Google Maps"
+  },
+  "開車路線 ↗": {
+    "en": "Driving route ↗",
+    "vi": "Lộ trình lái xe ↗"
+  },
+  "抵達桃園機場第二航廈、辦理報到": {
+    "en": "Arrive at Taoyuan Airport Terminal 2 and check in",
+    "vi": "Đến Nhà ga 2 Sân bay Đào Viên và làm thủ tục"
+  },
+  "預留起飛前三小時，辦理行李托運、安檢及出境。": {
+    "en": "Arrive three hours before departure for baggage check-in, security and immigration.",
+    "vi": "Đến trước giờ khởi hành ba tiếng để ký gửi hành lý, kiểm tra an ninh và làm thủ tục xuất cảnh."
+  },
+  "地圖 ↗": {
+    "en": "Map ↗",
+    "vi": "Bản đồ ↗"
+  },
+  "桃園出發｜JX1701": {
+    "en": "Depart from Taoyuan | JX1701",
+    "vi": "Khởi hành từ Đào Viên | JX1701"
+  },
+  "已訂": {
+    "en": "Booked",
+    "vi": "Đã đặt"
+  },
+  "抵達峴港、入境領行李": {
+    "en": "Arrive in Da Nang, clear immigration and collect luggage",
+    "vi": "Đến Đà Nẵng, làm thủ tục nhập cảnh và nhận hành lý"
+  },
+  "機場換匯：先換約 100 美元": {
+    "en": "Airport currency exchange: start with about US$100",
+    "vi": "Đổi tiền tại sân bay: trước tiên đổi khoảng 100 USD"
+  },
+  "領完行李、出境大廳前先換，約 250 萬越南盾，用到第 2 天下午韓市場換匯前（車資、Grab、小費）。晚餐與按摩若需付現，改換約 300 美元。": {
+    "en": "After collecting your luggage, exchange money before leaving the arrivals hall. About VND 2.5 million should cover transport, Grab and tips until the exchange stop at Han Market on the afternoon of Day 2. If dinner and the massage require cash, exchange about US$300 instead.",
+    "vi": "Sau khi nhận hành lý, hãy đổi tiền trước khi ra khỏi sảnh đến. Khoảng 2,5 triệu đồng đủ cho chi phí đi lại, Grab và tiền tip đến lúc đổi tiền tại Chợ Hàn vào chiều Ngày 2. Nếu bữa tối và mát-xa cần thanh toán tiền mặt, hãy đổi khoảng 300 USD."
+  },
+  "換匯建議 ↗": {
+    "en": "Currency exchange tips ↗",
+    "vi": "Gợi ý đổi tiền ↗"
+  },
+  "飯店入住、休息": {
+    "en": "Hotel check-in and rest",
+    "vi": "Nhận phòng khách sạn và nghỉ ngơi"
+  },
+  "海鮮晚餐｜4U Beach Restaurant": {
+    "en": "Seafood dinner | 4U Beach Restaurant",
+    "vi": "Bữa tối hải sản | 4U Beach Restaurant"
+  },
+  "待預約｜至少提前一週訂位": {
+    "en": "Reservation pending | Book at least one week ahead",
+    "vi": "Chưa đặt chỗ | Đặt trước ít nhất một tuần"
+  },
+  "第一排海景｜浪漫度假風": {
+    "en": "Front-row sea views | A romantic holiday setting",
+    "vi": "Tầm nhìn sát biển | Không gian nghỉ dưỡng lãng mạn"
+  },
+  "必點：": {
+    "en": "Must-order dishes:",
+    "vi": "Những món nên gọi:"
+  },
+  "帝王蟹、龍蝦、日本干貝、韓國鮑魚。": {
+    "en": "King crab, lobster, Japanese scallops and Korean abalone.",
+    "vi": "Cua hoàng đế, tôm hùm, sò điệp Nhật Bản và bào ngư Hàn Quốc."
+  },
+  "點餐前先確認活體秤重、單價與料理費。": {
+    "en": "Before ordering, confirm the live seafood weight, unit price and cooking charges.",
+    "vi": "Trước khi gọi món, xác nhận cân nặng hải sản sống, đơn giá và phí chế biến."
+  },
+  "Luxury Herbal Spa 四手按摩（90 分鐘）": {
+    "en": "Luxury Herbal Spa four-hand massage (90 minutes)",
+    "vi": "Mát-xa bốn tay tại Luxury Herbal Spa (90 phút)"
+  },
+  "待預約": {
+    "en": "Reservation pending",
+    "vi": "Chưa đặt chỗ"
+  },
+  "20:30–22:00｜90 分鐘療程；預約時確認遲到與取消規則。": {
+    "en": "20:30–22:00 | 90-minute treatment; confirm the late-arrival and cancellation policies when booking.",
+    "vi": "20:30–22:00 | Liệu trình 90 phút; xác nhận quy định đến muộn và hủy lịch khi đặt chỗ."
+  },
+  "開啟 Luxury Herbal Spa 201 Dương Đình Nghệ 分店地圖": {
+    "en": "Open the map for the Luxury Herbal Spa branch at 201 Dương Đình Nghệ",
+    "vi": "Mở bản đồ chi nhánh Luxury Herbal Spa tại 201 Dương Đình Nghệ"
+  },
+  "返回 M Hotel 休息": {
+    "en": "Return to M Hotel and rest",
+    "vi": "Về M Hotel nghỉ ngơi"
+  },
+  "按摩後搭 Grab 返回飯店。": {
+    "en": "Take a Grab back to the hotel after the massage.",
+    "vi": "Đi Grab về khách sạn sau khi mát-xa."
+  },
+  "今晚住宿：M Hotel Danang": {
+    "en": "Tonight’s stay: M Hotel Danang",
+    "vi": "Lưu trú tối nay: M Hotel Danang"
+  },
+  "查看 M Hotel Danang 的地圖": {
+    "en": "View M Hotel Danang on the map",
+    "vi": "Xem M Hotel Danang trên bản đồ"
+  },
+  "DAY 02 · 02/28（日）": {
+    "en": "DAY 02 · 02/28 (Sun)",
+    "vi": "NGÀY 02 · 28/02 (Chủ Nhật)"
+  },
+  "巴拿山・雲端法國村": {
+    "en": "Ba Na Hills · A French Village in the Clouds",
+    "vi": "Bà Nà Hills · Làng Pháp giữa mây trời"
+  },
+  "建議包車往返；": {
+    "en": "A private car is recommended for the round trip;",
+    "vi": "Nên thuê xe riêng khứ hồi;"
+  },
+  "巴拿山門票待確認": {
+    "en": "Ba Na Hills tickets to be confirmed",
+    "vi": "Chưa xác nhận vé Bà Nà Hills"
+  },
+  "☁️ 巴拿山 15–22°C｜山頂可能起霧、毛毛雨；帶保暖外套與雨衣。": {
+    "en": "☁️ Ba Na Hills 15–22°C | Fog and drizzle are possible at the summit; bring a warm jacket and a raincoat.",
+    "vi": "☁️ Bà Nà Hills 15–22°C | Trên đỉnh có thể có sương mù và mưa phùn; mang áo khoác ấm và áo mưa."
+  },
+  "巴拿山與峴港": {
+    "en": "Ba Na Hills and Da Nang",
+    "vi": "Bà Nà Hills và Đà Nẵng"
+  },
+  "峴港市區": {
+    "en": "Central Da Nang",
+    "vi": "Trung tâm Đà Nẵng"
+  },
+  "巴拿山與峴港地標": {
+    "en": "Ba Na Hills and Da Nang landmarks",
+    "vi": "Các địa danh Bà Nà Hills và Đà Nẵng"
+  },
+  "韓市場・Trình": {
+    "en": "Han Market · Trình",
+    "vi": "Chợ Hàn · Trình"
+  },
+  "巴拿山": {
+    "en": "Ba Na Hills",
+    "vi": "Bà Nà Hills"
+  },
+  "佛手橋・法國村": {
+    "en": "Golden Bridge · French Village",
+    "vi": "Cầu Vàng · Làng Pháp"
+  },
+  "龍橋": {
+    "en": "Dragon Bridge",
+    "vi": "Cầu Rồng"
+  },
+  "巴拿山去程": {
+    "en": "Outbound to Ba Na Hills",
+    "vi": "Chặng đi Bà Nà Hills"
+  },
+  "飯店 → 巴拿山纜車站": {
+    "en": "Hotel → Ba Na Hills cable car station",
+    "vi": "Khách sạn → Ga cáp treo Bà Nà Hills"
+  },
+  "在 Google 地圖開啟巴拿山去程的開車路線": {
+    "en": "Open the outbound Ba Na Hills driving route in Google Maps",
+    "vi": "Mở lộ trình lái xe đi Bà Nà Hills trên Google Maps"
+  },
+  "巴拿山回程": {
+    "en": "Return from Ba Na Hills",
+    "vi": "Chặng về từ Bà Nà Hills"
+  },
+  "巴拿山纜車站 → 韓市場 → My Hanh Seafood": {
+    "en": "Ba Na Hills cable car station → Han Market → My Hanh Seafood",
+    "vi": "Ga cáp treo Bà Nà Hills → Chợ Hàn → My Hanh Seafood"
+  },
+  "在 Google 地圖開啟巴拿山回程的開車路線": {
+    "en": "Open the return driving route from Ba Na Hills in Google Maps",
+    "vi": "Mở lộ trình lái xe về từ Bà Nà Hills trên Google Maps"
+  },
+  "龍橋表演與回飯店": {
+    "en": "Dragon Bridge show and return to the hotel",
+    "vi": "Xem biểu diễn tại Cầu Rồng và về khách sạn"
+  },
+  "餐廳 → 龍橋 → 飯店": {
+    "en": "Restaurant → Dragon Bridge → Hotel",
+    "vi": "Nhà hàng → Cầu Rồng → Khách sạn"
+  },
+  "在 Google 地圖開啟龍橋表演與回飯店的開車路線": {
+    "en": "Open the driving route for the Dragon Bridge show and hotel return in Google Maps",
+    "vi": "Mở lộ trình lái xe đi xem biểu diễn tại Cầu Rồng và về khách sạn trên Google Maps"
+  },
+  "園區內按「黃金佛手橋 → 花園 → 轉乘纜車 → 法國村」走，依現場指標轉乘。": {
+    "en": "Inside the park, follow Golden Bridge → Gardens → Cable car transfer → French Village, using the signs on site for transfers.",
+    "vi": "Trong khu du lịch, đi theo lộ trình Cầu Vàng → Vườn hoa → Chuyển tuyến cáp treo → Làng Pháp; chuyển tuyến theo biển chỉ dẫn tại chỗ."
+  },
+  "交通時間參考": {
+    "en": "Travel time guide",
+    "vi": "Tham khảo thời gian di chuyển"
+  },
+  "距離・車程・建議預留": {
+    "en": "Distance · Driving time · Recommended allowance",
+    "vi": "Khoảng cách · Thời gian đi xe · Thời gian nên dự trù"
+  },
+  "第 2 天交通時間參考": {
+    "en": "Day 2 travel time guide",
+    "vi": "Tham khảo thời gian di chuyển Ngày 2"
+  },
+  "路段": {
+    "en": "Route",
+    "vi": "Chặng đường"
+  },
+  "約距離": {
+    "en": "Approx. distance",
+    "vi": "Khoảng cách ước tính"
+  },
+  "約車程": {
+    "en": "Approx. driving time",
+    "vi": "Thời gian đi xe ước tính"
+  },
+  "建議預留": {
+    "en": "Recommended allowance",
+    "vi": "Thời gian nên dự trù"
+  },
+  "M Hotel → 巴拿山": {
+    "en": "M Hotel → Ba Na Hills",
+    "vi": "M Hotel → Bà Nà Hills"
+  },
+  "45 分": {
+    "en": "45 min",
+    "vi": "45 phút"
+  },
+  "60 分": {
+    "en": "60 min",
+    "vi": "60 phút"
+  },
+  "巴拿山 → 韓市場": {
+    "en": "Ba Na Hills → Han Market",
+    "vi": "Bà Nà Hills → Chợ Hàn"
+  },
+  "39 分": {
+    "en": "39 min",
+    "vi": "39 phút"
+  },
+  "飯店早餐": {
+    "en": "Breakfast at the hotel",
+    "vi": "Ăn sáng tại khách sạn"
+  },
+  "提早用餐，07:00 與包車司機會合。": {
+    "en": "Eat early and meet your private driver at 07:00.",
+    "vi": "Ăn sáng sớm và gặp tài xế xe riêng lúc 07:00."
+  },
+  "包車出發前往巴拿山": {
+    "en": "Depart for Ba Na Hills by private car",
+    "vi": "Khởi hành đi Bà Nà Hills bằng xe riêng"
+  },
+  "飯店至巴拿山預留約 60 分鐘。": {
+    "en": "Allow about 60 minutes from the hotel to Ba Na Hills.",
+    "vi": "Dự trù khoảng 60 phút đi từ khách sạn đến Bà Nà Hills."
+  },
+  "巴拿山纜車": {
+    "en": "Ba Na Hills cable car",
+    "vi": "Cáp treo Bà Nà Hills"
+  },
+  "規劃搭乘首班時段；營運時間出發前再確認。": {
+    "en": "Plan to take one of the first cable cars; reconfirm operating hours before the trip.",
+    "vi": "Dự kiến đi cáp treo trong khung giờ đầu tiên; kiểm tra lại giờ hoạt động trước chuyến đi."
+  },
+  "Sun World 營運公告 ↗": {
+    "en": "Sun World operating notices ↗",
+    "vi": "Thông báo hoạt động của Sun World ↗"
+  },
+  "黃金佛手橋": {
+    "en": "Golden Bridge",
+    "vi": "Cầu Vàng"
+  },
+  "巨型雙手托起金色步道，是巴拿山代表性的拍照地標。": {
+    "en": "Giant hands support a golden walkway at this iconic Ba Na Hills photo spot.",
+    "vi": "Đôi bàn tay khổng lồ nâng đỡ lối đi màu vàng, tạo nên điểm chụp ảnh biểu tượng của Bà Nà Hills."
+  },
+  "Le Jardin d’Amour（愛情花園）": {
+    "en": "Le Jardin d’Amour (Garden of Love)",
+    "vi": "Le Jardin d’Amour (Vườn hoa Tình Yêu)"
+  },
+  "歐式主題花園，適合賞花、散步與拍照。": {
+    "en": "European-style themed gardens for enjoying flowers, strolling and taking photos.",
+    "vi": "Các khu vườn chủ đề phong cách châu Âu, thích hợp ngắm hoa, đi dạo và chụp ảnh."
+  },
+  "轉乘到法國村 → 午餐 → 逛法國村": {
+    "en": "Transfer to the French Village → Lunch → Explore the French Village",
+    "vi": "Chuyển tuyến đến Làng Pháp → Ăn trưa → Tham quan Làng Pháp"
+  },
+  "歐式城堡、廣場與街景，適合用餐後慢慢逛。": {
+    "en": "European-style castles, squares and streets, ideal for a leisurely stroll after lunch.",
+    "vi": "Lâu đài, quảng trường và đường phố mang phong cách châu Âu, thích hợp đi dạo thong thả sau bữa trưa."
+  },
+  "準備搭纜車下山、包車前往韓市場": {
+    "en": "Get ready to take the cable car down and travel to Han Market by private car",
+    "vi": "Chuẩn bị xuống núi bằng cáp treo và đi xe riêng đến Chợ Hàn"
+  },
+  "14:00 開始移動、排隊與搭纜車下山；與司機會合後直達韓市場，目標 16:00 抵達。": {
+    "en": "Start walking, queuing and taking the cable car down at 14:00. Meet the driver and go straight to Han Market, aiming to arrive at 16:00.",
+    "vi": "Bắt đầu di chuyển, xếp hàng và xuống núi bằng cáp treo lúc 14:00. Gặp tài xế rồi đi thẳng đến Chợ Hàn, dự kiến đến lúc 16:00."
+  },
+  "韓市場": {
+    "en": "Han Market",
+    "vi": "Chợ Hàn"
+  },
+  "峴港市區的傳統市場，可逛在地食品與伴手禮。": {
+    "en": "A traditional market in central Da Nang for local food and souvenirs.",
+    "vi": "Khu chợ truyền thống ở trung tâm Đà Nẵng, nơi có thể mua thực phẩm địa phương và quà lưu niệm."
+  },
+  "順路換匯：": {
+    "en": "Exchange money along the way:",
+    "vi": "Tiện đường đổi tiền:"
+  },
+  "對面金店（Soạn Hà、Tâm Thịnh Lợi）約 19:00 打烊，先換再逛。": {
+    "en": "The gold shops opposite (Soạn Hà and Tâm Thịnh Lợi) close at around 19:00; exchange money before browsing the market.",
+    "vi": "Các tiệm vàng đối diện (Soạn Hà, Tâm Thịnh Lợi) đóng cửa khoảng 19:00; nên đổi tiền trước rồi mới đi chợ."
+  },
+  "Trình 酪梨咖啡（Cà phê bơ）": {
+    "en": "Trình avocado coffee (Cà phê bơ)",
+    "vi": "Cà phê bơ Trình"
+  },
+  "酪梨綿密、咖啡微苦，像一杯甜點。": {
+    "en": "Creamy avocado and slightly bitter coffee make this feel like dessert in a cup.",
+    "vi": "Bơ béo mịn kết hợp với cà phê hơi đắng, như một món tráng miệng trong ly."
+  },
+  "韓市場 Bạch Đằng 街入口，01 號攤位。": {
+    "en": "Stall 01 at the Bạch Đằng Street entrance to Han Market.",
+    "vi": "Quầy số 01, lối vào Chợ Hàn trên đường Bạch Đằng."
+  },
+  "峴港觀光局介紹 ↗": {
+    "en": "Da Nang Tourism introduction ↗",
+    "vi": "Giới thiệu của Du lịch Đà Nẵng ↗"
+  },
+  "咖啡店地圖 ↗": {
+    "en": "Café map ↗",
+    "vi": "Bản đồ quán cà phê ↗"
+  },
+  "晚餐｜My Hanh Seafood": {
+    "en": "Dinner | My Hanh Seafood",
+    "vi": "Bữa tối | My Hanh Seafood"
+  },
+  "米其林指南入選": {
+    "en": "Selected by the MICHELIN Guide",
+    "vi": "Được tuyển chọn trong Cẩm nang MICHELIN"
+  },
+  "前往龍橋": {
+    "en": "Head to Dragon Bridge",
+    "vi": "Đến Cầu Rồng"
+  },
+  "晚餐後搭 Grab 前往，預留步行與選擇觀賞位置的時間。": {
+    "en": "Take a Grab after dinner, allowing time to walk and choose a viewing spot.",
+    "vi": "Đi Grab sau bữa tối, dự trù thời gian đi bộ và chọn vị trí xem."
+  },
+  "龍橋噴火、噴水表演與韓江夜景": {
+    "en": "Dragon Bridge fire and water show and Han River night views",
+    "vi": "Xem Cầu Rồng phun lửa, phun nước và ngắm Sông Hàn về đêm"
+  },
+  "本晚優先欣賞龍橋表演，結束後回飯店休息。": {
+    "en": "Prioritize the Dragon Bridge show tonight, then return to the hotel to rest.",
+    "vi": "Tối nay ưu tiên xem biểu diễn tại Cầu Rồng, sau đó về khách sạn nghỉ ngơi."
+  },
+  "目前官方公告為週五、六、日 21:00；出發前確認當日場次。": {
+    "en": "The current official schedule is 21:00 on Fridays, Saturdays and Sundays; confirm the day’s performance before the trip.",
+    "vi": "Theo thông báo chính thức hiện tại, biểu diễn diễn ra lúc 21:00 vào Thứ Sáu, Thứ Bảy và Chủ Nhật; xác nhận lịch biểu diễn trong ngày trước chuyến đi."
+  },
+  "峴港觀光局場次資訊 ↗": {
+    "en": "Da Nang Tourism show schedule ↗",
+    "vi": "Lịch biểu diễn từ Du lịch Đà Nẵng ↗"
+  },
+  "雨霧備案：改市區咖啡、按摩及室內活動。": {
+    "en": "Rain or fog alternative: cafés, massages and indoor activities in the city.",
+    "vi": "Phương án khi mưa hoặc có sương mù: đi cà phê, mát-xa và tham gia hoạt động trong nhà ở trung tâm thành phố."
+  },
+  "DAY 03 · 03/01（一）": {
+    "en": "DAY 03 · 03/01 (Mon)",
+    "vi": "NGÀY 03 · 01/03 (Thứ Hai)"
+  },
+  "五行山・會安古城": {
+    "en": "Marble Mountains · Hoi An Ancient Town",
+    "vi": "Ngũ Hành Sơn · Phố cổ Hội An"
+  },
+  "建議包車跨城": {
+    "en": "A private car is recommended for the intercity trip",
+    "vi": "Nên thuê xe riêng để di chuyển giữa hai thành phố"
+  },
+  "🌤️ 五行山・會安 21–28°C｜爬五行山日曬強，帶帽子和水。": {
+    "en": "🌤️ Marble Mountains · Hoi An 21–28°C | Strong sun on the climb at Marble Mountains; bring a hat and water.",
+    "vi": "🌤️ Ngũ Hành Sơn · Hội An 21–28°C | Nắng gắt khi leo Ngũ Hành Sơn; mang mũ và nước."
+  },
+  "峴港到會安": {
+    "en": "Da Nang to Hoi An",
+    "vi": "Từ Đà Nẵng đến Hội An"
+  },
+  "秋盆河": {
+    "en": "Thu Bon River",
+    "vi": "Sông Thu Bồn"
+  },
+  "峴港到會安地標": {
+    "en": "Landmarks from Da Nang to Hoi An",
+    "vi": "Các địa danh từ Đà Nẵng đến Hội An"
+  },
+  "峴港・M Hotel": {
+    "en": "Da Nang · M Hotel",
+    "vi": "Đà Nẵng · M Hotel"
+  },
+  "五行山": {
+    "en": "Marble Mountains",
+    "vi": "Ngũ Hành Sơn"
+  },
+  "會安古城": {
+    "en": "Hoi An Ancient Town",
+    "vi": "Phố cổ Hội An"
+  },
+  "夜市・Madam Khanh": {
+    "en": "Night market · Madam Khanh",
+    "vi": "Chợ đêm · Madam Khanh"
+  },
+  "飯店 → 五行山 → Laluna 飯店": {
+    "en": "Hotel → Marble Mountains → Laluna hotel",
+    "vi": "Khách sạn → Ngũ Hành Sơn → Khách sạn Laluna"
+  },
+  "在 Google 地圖開啟峴港到會安的開車路線": {
+    "en": "Open the Da Nang to Hoi An driving route in Google Maps",
+    "vi": "Mở lộ trình lái xe từ Đà Nẵng đến Hội An trên Google Maps"
+  },
+  "會安古城散步": {
+    "en": "Hoi An Ancient Town walk",
+    "vi": "Đi dạo Phố cổ Hội An"
+  },
+  "Laluna → 高樓麵 → Song Leather → 進記古宅 → 福建會館 → Faifo Coffee → Madam Khanh → 夜市": {
+    "en": "Laluna → Cao lầu noodles → Song Leather → Tan Ky Old House → Fujian Assembly Hall → Faifo Coffee → Madam Khanh → Night market",
+    "vi": "Laluna → Cao lầu → Song Leather → Nhà cổ Tấn Ký → Hội quán Phúc Kiến → Faifo Coffee → Madam Khanh → Chợ đêm"
+  },
+  "在 Google 地圖開啟會安古城散步的步行路線": {
+    "en": "Open the Hoi An Ancient Town walking route in Google Maps",
+    "vi": "Mở lộ trình đi bộ Phố cổ Hội An trên Google Maps"
+  },
+  "步行路線 ↗": {
+    "en": "Walking route ↗",
+    "vi": "Lộ trình đi bộ ↗"
+  },
+  "第 3 天交通時間參考": {
+    "en": "Day 3 travel time guide",
+    "vi": "Tham khảo thời gian di chuyển Ngày 3"
+  },
+  "M Hotel → 五行山": {
+    "en": "M Hotel → Marble Mountains",
+    "vi": "M Hotel → Ngũ Hành Sơn"
+  },
+  "10 分": {
+    "en": "10 min",
+    "vi": "10 phút"
+  },
+  "20 分": {
+    "en": "20 min",
+    "vi": "20 phút"
+  },
+  "五行山 → Laluna": {
+    "en": "Marble Mountains → Laluna",
+    "vi": "Ngũ Hành Sơn → Laluna"
+  },
+  "30 分": {
+    "en": "30 min",
+    "vi": "30 phút"
+  },
+  "40 分": {
+    "en": "40 min",
+    "vi": "40 phút"
+  },
+  "早餐、退房": {
+    "en": "Breakfast and check-out",
+    "vi": "Ăn sáng và trả phòng"
+  },
+  "確認明日椰子船預約": {
+    "en": "Confirm tomorrow’s basket boat booking",
+    "vi": "Xác nhận lịch đặt thuyền thúng ngày mai"
+  },
+  "用 WhatsApp 再確認 3/2 10:15 的集合位置與預約內容。": {
+    "en": "Use WhatsApp to reconfirm the meeting point and booking details for 10:15 on 3/2.",
+    "vi": "Dùng WhatsApp xác nhận lại điểm hẹn và nội dung đặt chỗ lúc 10:15 ngày 02/03."
+  },
+  "石灰岩山群結合洞穴、寺廟與觀景點；依體力選擇登階。": {
+    "en": "A cluster of limestone hills with caves, temples and viewpoints; choose how many steps to climb based on your energy level.",
+    "vi": "Quần thể núi đá vôi với hang động, chùa và điểm ngắm cảnh; chọn mức độ leo bậc thang phù hợp với thể lực."
+  },
+  "先到飯店寄放行李": {
+    "en": "Stop at the hotel first to leave your luggage",
+    "vi": "Ghé khách sạn gửi hành lý trước"
+  },
+  "會安午餐｜Cao Lầu Thanh": {
+    "en": "Lunch in Hoi An | Cao Lầu Thanh",
+    "vi": "Ăn trưa tại Hội An | Cao Lầu Thanh"
+  },
+  "會安招牌高樓麵（Cao Lầu）｜不需訂位": {
+    "en": "Hoi An’s signature cao lầu noodles | No reservation needed",
+    "vi": "Cao lầu đặc sản Hội An | Không cần đặt chỗ"
+  },
+  "會安古鎮｜訂做皮拖鞋": {
+    "en": "Hoi An Ancient Town | Custom leather sandals",
+    "vi": "Phố cổ Hội An | Đặt làm dép da"
+  },
+  "現場挑款、量腳，約定 3/2 晚上 20:30 試穿取件；預留需要微調的時間。": {
+    "en": "Choose a style and have your feet measured on site. Arrange a fitting and pickup at 20:30 on 3/2, leaving time for any adjustments.",
+    "vi": "Chọn mẫu và đo chân tại cửa hàng. Hẹn thử và nhận dép lúc 20:30 tối 02/03; dự trù thời gian nếu cần chỉnh sửa."
+  },
+  "古城購票・進記古宅": {
+    "en": "Ancient Town tickets · Tan Ky Old House",
+    "vi": "Mua vé Phố cổ · Nhà cổ Tấn Ký"
+  },
+  "先至官方售票亭購票，再參觀進記古宅。": {
+    "en": "Buy tickets at an official ticket booth first, then visit Tan Ky Old House.",
+    "vi": "Mua vé tại quầy bán vé chính thức trước, sau đó tham quan Nhà cổ Tấn Ký."
+  },
+  "門票請隨身攜帶、不要弄丟": {
+    "en": "Keep your ticket with you and do not lose it",
+    "vi": "Hãy giữ vé bên mình và đừng làm mất"
+  },
+  "，後續參觀可能需出示。": {
+    "en": ", as you may need to show it at later stops.",
+    "vi": ", vì có thể cần xuất trình tại các điểm tham quan tiếp theo."
+  },
+  "售票亭地圖 ↗": {
+    "en": "Ticket booth map ↗",
+    "vi": "Bản đồ quầy bán vé ↗"
+  },
+  "進記古宅地圖 ↗": {
+    "en": "Tan Ky Old House map ↗",
+    "vi": "Bản đồ Nhà cổ Tấn Ký ↗"
+  },
+  "福建會館": {
+    "en": "Fujian Assembly Hall",
+    "vi": "Hội quán Phúc Kiến"
+  },
+  "憑古城門票參觀，欣賞會館建築與文化。": {
+    "en": "Use your Ancient Town ticket to visit and admire the assembly hall’s architecture and culture.",
+    "vi": "Dùng vé Phố cổ để tham quan, chiêm ngưỡng kiến trúc và tìm hiểu văn hóa của hội quán."
+  },
+  "Faifo Coffee 屋頂咖啡": {
+    "en": "Rooftop coffee at Faifo Coffee",
+    "vi": "Cà phê sân thượng tại Faifo Coffee"
+  },
+  "雞蛋咖啡、椰子咖啡": {
+    "en": "Egg coffee and coconut coffee",
+    "vi": "Cà phê trứng, cà phê dừa"
+  },
+  "晚餐": {
+    "en": "Dinner",
+    "vi": "Bữa tối"
+  },
+  "越南法國麵包（Bánh Mì）": {
+    "en": "Vietnamese baguette sandwich (Bánh Mì)",
+    "vi": "Bánh mì Việt Nam"
+  },
+  "國際知名街頭美食・必吃": {
+    "en": "Internationally renowned street food · A must-try",
+    "vi": "Món ăn đường phố nổi tiếng thế giới · Nhất định nên thử"
+  },
+  "酥脆法國麵包，夾入烤肉、肝醬、香菜及醃漬蔬菜。": {
+    "en": "A crisp baguette filled with grilled meat, pâté, coriander and pickled vegetables.",
+    "vi": "Bánh mì giòn kẹp thịt nướng, pa-tê, rau mùi và rau củ ngâm chua."
+  },
+  "飯後散步｜燈籠夜景與夜市": {
+    "en": "After-dinner walk | Lantern-lit streets and night market",
+    "vi": "Đi dạo sau bữa tối | Ngắm đèn lồng và chợ đêm"
+  },
+  "燈籠點亮古城與河岸，可散步逛夜市；遊船可現場決定。": {
+    "en": "Lanterns light up the Ancient Town and riverfront. Stroll through the night market and decide on a boat ride when you get there.",
+    "vi": "Đèn lồng thắp sáng Phố cổ và ven sông. Có thể dạo chợ đêm; việc đi thuyền có thể quyết định tại chỗ."
+  },
+  "今晚住宿：Laluna Hoi An Riverside Hotel & Spa": {
+    "en": "Tonight’s stay: Laluna Hoi An Riverside Hotel & Spa",
+    "vi": "Lưu trú tối nay: Laluna Hoi An Riverside Hotel & Spa"
+  },
+  "查看 Laluna Hoi An Riverside Hotel & Spa 的地圖": {
+    "en": "View Laluna Hoi An Riverside Hotel & Spa on the map",
+    "vi": "Xem Laluna Hoi An Riverside Hotel & Spa trên bản đồ"
+  }
+}

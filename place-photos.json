@@ -1,0 +1,1232 @@
+[
+  {
+    "id": "m-hotel",
+    "matchTerms": [
+      "M Hotel Danang",
+      "飯店入住、休息"
+    ],
+    "localsrc": "assets/places/m-hotel-480-942a384d19.webp",
+    "src": "assets/places/m-hotel-480-942a384d19.webp",
+    "srcset": "assets/places/m-hotel-240-b84a61bad9.webp 240w, assets/places/m-hotel-480-942a384d19.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/m-hotel-240-b84a61bad9.webp",
+        "bytes": 7890,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/m-hotel-480-942a384d19.webp",
+        "bytes": 26006,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://mhotel.vn/property/m-hotel-da-nang/",
+    "imageUrl": "https://mhotel.vn/wp-content/uploads/2022/12/m-hotel-4-3-no-scaled.jpg",
+    "credit": "M Hotel Danang",
+    "alt": {
+      "zh": "M Hotel Danang",
+      "en": "M Hotel Danang",
+      "vi": "M Hotel Danang"
+    }
+  },
+  {
+    "id": "luxury-herbal",
+    "matchTerms": [
+      "Luxury Herbal Spa"
+    ],
+    "localsrc": "assets/places/luxury-herbal-480-6b14b29833.webp",
+    "src": "assets/places/luxury-herbal-480-6b14b29833.webp",
+    "srcset": "assets/places/luxury-herbal-240-a0cfccbc04.webp 240w, assets/places/luxury-herbal-480-6b14b29833.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/luxury-herbal-240-a0cfccbc04.webp",
+        "bytes": 7980,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/luxury-herbal-480-6b14b29833.webp",
+        "bytes": 20934,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://herbalspa.vn/en/branches/herbal-spa-221.html",
+    "imageUrl": "https://herbalspa.vn/data/news/banner/mobile/herbal-spa-da-nang-221.webp",
+    "credit": "Herbal Spa",
+    "alt": {
+      "zh": "Luxury Herbal Spa 201 分店",
+      "en": "Luxury Herbal Spa at 201 Dương Đình Nghệ",
+      "vi": "Luxury Herbal Spa tại 201 Dương Đình Nghệ"
+    }
+  },
+  {
+    "id": "4u-beach",
+    "imageUrl": "https://4useafood.vn/wp-content/uploads/2023/03/DSC08543-Large.jpg",
+    "sourceUrl": "https://4useafood.vn/",
+    "credit": "4U Seafood",
+    "alt": {
+      "zh": "4U Beach Restaurant 海景餐廳",
+      "en": "4U Beach Restaurant",
+      "vi": "Nhà hàng 4U Beach"
+    },
+    "matchTerms": [
+      "4U Beach Restaurant"
+    ],
+    "localsrc": "assets/places/4u-beach-480-3e5c7ac80c.webp",
+    "src": "assets/places/4u-beach-480-3e5c7ac80c.webp",
+    "srcset": "assets/places/4u-beach-240-c306fbb0c8.webp 240w, assets/places/4u-beach-480-3e5c7ac80c.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/4u-beach-240-c306fbb0c8.webp",
+        "bytes": 7816,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/4u-beach-480-3e5c7ac80c.webp",
+        "bytes": 22862,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300
+  },
+  {
+    "id": "my-hanh",
+    "matchTerms": [
+      "My Hanh Seafood"
+    ],
+    "localsrc": "assets/places/my-hanh-480-1112153f7f.webp",
+    "src": "assets/places/my-hanh-480-1112153f7f.webp",
+    "srcset": "assets/places/my-hanh-240-10ef3b4bae.webp 240w, assets/places/my-hanh-480-1112153f7f.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/my-hanh-240-10ef3b4bae.webp",
+        "bytes": 5076,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/my-hanh-480-1112153f7f.webp",
+        "bytes": 11974,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://myhanhseafood.vn/",
+    "imageUrl": "https://myhanhseafood.vn/wp-content/uploads/2026/02/tang-1.jpg",
+    "credit": "My Hanh Seafood",
+    "alt": {
+      "zh": "My Hanh Seafood 餐廳",
+      "en": "My Hanh Seafood restaurant",
+      "vi": "Nhà hàng hải sản Mỹ Hạnh"
+    }
+  },
+  {
+    "id": "laluna",
+    "matchTerms": [
+      "先到飯店寄放行李",
+      "Laluna"
+    ],
+    "localsrc": "assets/places/laluna-480-62a5240f6c.webp",
+    "src": "assets/places/laluna-480-62a5240f6c.webp",
+    "srcset": "assets/places/laluna-240-45474946bb.webp 240w, assets/places/laluna-480-62a5240f6c.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/laluna-240-45474946bb.webp",
+        "bytes": 9094,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/laluna-480-62a5240f6c.webp",
+        "bytes": 28980,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://www.lalunahoian.com/",
+    "imageUrl": "https://assets.lalunahoian.com/uploaded/repo/69185802718da1ecfad353b1c02db9258c85a44371f5746b989afde72322acd1/v2/source/1900.webp",
+    "credit": "Laluna Hoi An",
+    "alt": {
+      "zh": "Laluna Hoi An Riverside Hotel & Spa",
+      "en": "Laluna Hoi An Riverside Hotel & Spa",
+      "vi": "Laluna Hoi An Riverside Hotel & Spa"
+    }
+  },
+  {
+    "id": "roving-chillhouse",
+    "matchTerms": [
+      "Roving Chillhouse",
+      "午餐・稻田咖啡"
+    ],
+    "localsrc": "assets/places/roving-chillhouse-480-373087d298.webp",
+    "src": "assets/places/roving-chillhouse-480-373087d298.webp",
+    "srcset": "assets/places/roving-chillhouse-240-a8b3007c49.webp 240w, assets/places/roving-chillhouse-480-373087d298.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/roving-chillhouse-240-a8b3007c49.webp",
+        "bytes": 5276,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/roving-chillhouse-480-373087d298.webp",
+        "bytes": 17850,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://www.rovingchillhouse.com/",
+    "imageUrl": "https://i.postimg.cc/4yz13TH1/View.jpg",
+    "credit": "Roving Chillhouse",
+    "alt": {
+      "zh": "Roving Chillhouse 的稻田景觀",
+      "en": "Rice-field views at Roving Chillhouse",
+      "vi": "Khung cảnh đồng lúa tại Roving Chillhouse"
+    }
+  },
+  {
+    "id": "la-spa",
+    "matchTerms": [
+      "La Spa Hoi An"
+    ],
+    "localsrc": "assets/places/la-spa-480-ed5d020f5d.webp",
+    "src": "assets/places/la-spa-480-ed5d020f5d.webp",
+    "srcset": "assets/places/la-spa-240-10701dbe07.webp 240w, assets/places/la-spa-480-ed5d020f5d.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/la-spa-240-10701dbe07.webp",
+        "bytes": 8880,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/la-spa-480-ed5d020f5d.webp",
+        "bytes": 28828,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://laspas.vn/hoi-an/",
+    "imageUrl": "https://laspas.vn/hoi-an/wp-content/uploads/sites/4/2018/08/slide-1.jpg",
+    "credit": "La Spa Hoi An",
+    "alt": {
+      "zh": "La Spa Hoi An 按摩空間",
+      "en": "La Spa Hoi An treatment space",
+      "vi": "Không gian trị liệu La Spa Hội An"
+    }
+  },
+  {
+    "id": "thia-go",
+    "imageUrl": "https://content.pancake.vn/1/fwebp80/84/54/6b/2e/3eb51b5d25f751ebeafb81605adebfd3e4acd4db85f41b5a6f0f1758-w:1440-h:664-l:333483-t:image/jpeg.jpg",
+    "sourceUrl": "https://danang.thiagorestaurant.com/",
+    "credit": "Thìa Gỗ",
+    "alt": {
+      "zh": "Thìa Gỗ 的越南料理",
+      "en": "Vietnamese food at Thìa Gỗ",
+      "vi": "Ẩm thực Việt tại Thìa Gỗ"
+    },
+    "matchTerms": [
+      "Thìa Gỗ"
+    ],
+    "localsrc": "assets/places/thia-go-480-3abfb501f4.webp",
+    "src": "assets/places/thia-go-480-3abfb501f4.webp",
+    "srcset": "assets/places/thia-go-240-ec3af4d76a.webp 240w, assets/places/thia-go-480-3abfb501f4.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/thia-go-240-ec3af4d76a.webp",
+        "bytes": 10582,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/thia-go-480-3abfb501f4.webp",
+        "bytes": 33946,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300
+  },
+  {
+    "id": "my-khe",
+    "matchTerms": [
+      "美溪沙灘散步"
+    ],
+    "localsrc": "assets/places/my-khe-480-5bfa84da82.webp",
+    "src": "assets/places/my-khe-480-5bfa84da82.webp",
+    "srcset": "assets/places/my-khe-240-501b4863a7.webp 240w, assets/places/my-khe-480-5bfa84da82.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/my-khe-240-501b4863a7.webp",
+        "bytes": 6176,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/my-khe-480-5bfa84da82.webp",
+        "bytes": 20590,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://vietnam.travel/things-to-do/must-visit-places-in-da-nang/",
+    "imageUrl": "https://images.vietnam.travel/inline-images/shutterstock_1359964421_resize.jpg",
+    "credit": "Vietnam Tourism",
+    "alt": {
+      "zh": "峴港美溪沙灘與海岸",
+      "en": "My Khe Beach and the Da Nang coastline",
+      "vi": "Bãi biển Mỹ Khê và bờ biển Đà Nẵng"
+    }
+  },
+  {
+    "id": "linh-ung",
+    "matchTerms": [
+      "山茶半島靈應寺",
+      "Linh Ung Pagoda"
+    ],
+    "localsrc": "assets/places/linh-ung-480-59e1d4b116.webp",
+    "src": "assets/places/linh-ung-480-59e1d4b116.webp",
+    "srcset": "assets/places/linh-ung-240-761b326be7.webp 240w, assets/places/linh-ung-480-59e1d4b116.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/linh-ung-240-761b326be7.webp",
+        "bytes": 8702,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/linh-ung-480-59e1d4b116.webp",
+        "bytes": 28802,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://vietnam.travel/things-to-do/must-visit-places-in-da-nang/",
+    "imageUrl": "https://images.vietnam.travel/inline-images/782A3225_resize.jpg",
+    "credit": "Vietnam Tourism",
+    "alt": {
+      "zh": "山茶半島靈應寺的觀音像",
+      "en": "Lady Buddha at Linh Ung Pagoda on Son Tra",
+      "vi": "Tượng Quan Âm tại chùa Linh Ứng, Sơn Trà"
+    }
+  },
+  {
+    "id": "dragon-bridge",
+    "matchTerms": [
+      "龍橋噴火",
+      "龍橋與韓江",
+      "Dragon Bridge"
+    ],
+    "localsrc": "assets/places/dragon-bridge-480-f5f3d3c025.webp",
+    "src": "assets/places/dragon-bridge-480-f5f3d3c025.webp",
+    "srcset": "assets/places/dragon-bridge-240-dc10773a3f.webp 240w, assets/places/dragon-bridge-480-f5f3d3c025.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/dragon-bridge-240-dc10773a3f.webp",
+        "bytes": 5668,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/dragon-bridge-480-f5f3d3c025.webp",
+        "bytes": 18262,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://vietnam.travel/things-to-do/must-visit-places-in-da-nang/",
+    "imageUrl": "https://images.vietnam.travel/inline-images/shutterstock_1741919756_resize.jpg",
+    "credit": "Vietnam Tourism",
+    "alt": {
+      "zh": "峴港龍橋與韓江景色",
+      "en": "Dragon Bridge and the Han River in Da Nang",
+      "vi": "Cầu Rồng và sông Hàn Đà Nẵng"
+    },
+    "display": "thumbnail"
+  },
+  {
+    "id": "golden-bridge",
+    "matchTerms": [
+      "黃金佛手橋",
+      "Golden Bridge"
+    ],
+    "localsrc": "assets/places/golden-bridge-480-b1c56fd017.webp",
+    "src": "assets/places/golden-bridge-480-b1c56fd017.webp",
+    "srcset": "assets/places/golden-bridge-240-dc9c932e63.webp 240w, assets/places/golden-bridge-480-b1c56fd017.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/golden-bridge-240-dc9c932e63.webp",
+        "bytes": 6260,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/golden-bridge-480-b1c56fd017.webp",
+        "bytes": 20204,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://vietnam.travel/things-to-do/must-visit-places-in-da-nang/",
+    "imageUrl": "https://images.vietnam.travel/inline-images/Copy%20of%206Z3A9183.jpg",
+    "credit": "Vietnam Tourism",
+    "alt": {
+      "zh": "巴拿山黃金佛手橋",
+      "en": "Golden Bridge at Ba Na Hills",
+      "vi": "Cầu Vàng tại Bà Nà Hills"
+    }
+  },
+  {
+    "id": "marble-mountains",
+    "matchTerms": [
+      "五行山",
+      "Marble Mountains"
+    ],
+    "localsrc": "assets/places/marble-mountains-480-9ec09cb56a.webp",
+    "src": "assets/places/marble-mountains-480-9ec09cb56a.webp",
+    "srcset": "assets/places/marble-mountains-240-ed9bfab067.webp 240w, assets/places/marble-mountains-480-9ec09cb56a.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/marble-mountains-240-ed9bfab067.webp",
+        "bytes": 7086,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/marble-mountains-480-9ec09cb56a.webp",
+        "bytes": 25456,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://vietnam.travel/things-to-do/around-marble-mountains",
+    "imageUrl": "https://images.vietnam.travel/inline-images/marble%20mountain%20da%20nang-5.jpg",
+    "credit": "Vietnam Tourism",
+    "alt": {
+      "zh": "五行山的景觀",
+      "en": "Views from the Marble Mountains",
+      "vi": "Phong cảnh nhìn từ Ngũ Hành Sơn"
+    }
+  },
+  {
+    "id": "love-garden",
+    "matchTerms": [
+      "Le Jardin d’Amour"
+    ],
+    "localsrc": "assets/places/love-garden-480-ecb7613a25.webp",
+    "src": "assets/places/love-garden-480-ecb7613a25.webp",
+    "srcset": "assets/places/love-garden-240-49aa7bf86b.webp 240w, assets/places/love-garden-480-ecb7613a25.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/love-garden-240-49aa7bf86b.webp",
+        "bytes": 10360,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/love-garden-480-ecb7613a25.webp",
+        "bytes": 32446,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://sunworld.vn/en/banahills/iconic-landmark/discover-the-vibrant-colors-of-ba-na-hills-flower-gardens-all-year-round-28995",
+    "imageUrl": "https://sun-ecommerce-cdn.azureedge.net/ecommerce/service-sites/asset/SunWorldBaNaHill/google-doc/post_id_28995/AD_4nXfo55e2eXMYZzuIklzWIqhOHFVyN6elL6fP3zyB0EU14nGL5YyUuNC5ojrjxJNNvpXHelGfbfoHawJd6ydZjCQ7mc4l0695Xf2cNJ10MzQNjhmO2yMBtujp2e1UxSXk8hwbw55Q0MbBa6WSMbWcFaHS68NzsTTjEgMFlFe5ens8O9rub_FG%3Ds2048.webp",
+    "credit": "Sun World Ba Na Hills",
+    "alt": {
+      "zh": "巴拿山 Le Jardin d’Amour 愛情花園",
+      "en": "Le Jardin d’Amour flower gardens at Ba Na Hills",
+      "vi": "Vườn hoa Le Jardin d’Amour tại Bà Nà Hills"
+    }
+  },
+  {
+    "id": "french-village",
+    "matchTerms": [
+      "轉乘到法國村",
+      "逛法國村",
+      "French Village"
+    ],
+    "localsrc": "assets/places/french-village-480-b4e8bf2065.webp",
+    "src": "assets/places/french-village-480-b4e8bf2065.webp",
+    "srcset": "assets/places/french-village-240-4273fe53d6.webp 240w, assets/places/french-village-480-b4e8bf2065.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/french-village-240-4273fe53d6.webp",
+        "bytes": 6702,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/french-village-480-b4e8bf2065.webp",
+        "bytes": 18956,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://sunworld.vn/en/banahills/sunworld-news/price-list-tickets-services-sun-world-ba-na-hills-year-2026-19796",
+    "imageUrl": "https://sun-ecommerce-cdn.azureedge.net/ecommerce/service-sites/asset/SunWorldBaNaHill/google-doc/post_id_19796/AD_4nXf4aenY_zIR2Ep8zYZiakD2ijUeB85OCSHMBQ3E3G_1GA4MA1Lvjh2Z7bU8VVlvYswHcxMb4WemK0viFQkIZlnj2J2OcroV7VGBaAAOuEx9P7zqLbUdP3-emwUEPUfrjWlzSxtmDo5qEsQBbKTMw6fXsSDgRWP0g4isOSJgvzHZUPC4yu4%3Ds2048.webp",
+    "credit": "Sun World Ba Na Hills",
+    "alt": {
+      "zh": "巴拿山法國村",
+      "en": "French Village at Ba Na Hills",
+      "vi": "Làng Pháp tại Bà Nà Hills"
+    }
+  },
+  {
+    "id": "han-market",
+    "matchTerms": [
+      "韓市場",
+      "Han Market"
+    ],
+    "localsrc": "assets/places/han-market-480-fade2a68e9.webp",
+    "src": "assets/places/han-market-480-fade2a68e9.webp",
+    "srcset": "assets/places/han-market-240-f5a3c480e0.webp 240w, assets/places/han-market-480-fade2a68e9.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/han-market-240-f5a3c480e0.webp",
+        "bytes": 9066,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/han-market-480-fade2a68e9.webp",
+        "bytes": 36400,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://danangfantasticity.com/en/shopping-2/han-market-2",
+    "imageUrl": "https://danangfantasticity.com/wp-content/uploads/2023/10/nhung-khu-cho-noi-tieng-tai-da-nang-khong-the-bo-qua-cho-han-da-nang-1.jpg",
+    "credit": "Danang Fantasticity",
+    "alt": {
+      "zh": "峴港韓市場",
+      "en": "Han Market in Da Nang",
+      "vi": "Chợ Hàn Đà Nẵng"
+    }
+  },
+  {
+    "id": "trinh-han-market",
+    "matchTerms": [
+      "Trình 酪梨咖啡",
+      "Trình"
+    ],
+    "localsrc": "assets/places/trinh-han-market-480-2cee4ee413.webp",
+    "src": "assets/places/trinh-han-market-480-2cee4ee413.webp",
+    "srcset": "assets/places/trinh-han-market-240-34b0b2b65f.webp 240w, assets/places/trinh-han-market-480-2cee4ee413.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/trinh-han-market-240-34b0b2b65f.webp",
+        "bytes": 8290,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/trinh-han-market-480-2cee4ee413.webp",
+        "bytes": 26486,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://danangfantasticity.com/en/coffee-shop/trinh-han-market-a-da-nang-coffee-brand-in-the-heart-of-a-traditional-market",
+    "imageUrl": "https://danangfantasticity.com/wp-content/uploads/2025/04/trinh-cho-han-thuong-hieu-ca-phe-da-nang-giua-long-cho-truyen-thong-06.jpg",
+    "credit": "Trình / Danang Fantasticity",
+    "alt": {
+      "zh": "韓市場入口的 Trình 咖啡",
+      "en": "Trình Coffee at the Han Market entrance",
+      "vi": "Trình Cà Phê tại cổng chợ Hàn"
+    }
+  },
+  {
+    "id": "son-tra-marina",
+    "matchTerms": [
+      "Sơn Trà Marina",
+      "Son Tra Marina"
+    ],
+    "localsrc": "assets/places/son-tra-marina-480-cb3a81f1f0.webp",
+    "src": "assets/places/son-tra-marina-480-cb3a81f1f0.webp",
+    "srcset": "assets/places/son-tra-marina-240-bd951b2b40.webp 240w, assets/places/son-tra-marina-480-cb3a81f1f0.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/son-tra-marina-240-bd951b2b40.webp",
+        "bytes": 9922,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/son-tra-marina-480-cb3a81f1f0.webp",
+        "bytes": 35498,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://danangfantasticity.com/en/the-son-tra-peninsula",
+    "imageUrl": "https://danangfantasticity.com/wp-content/uploads/2025/08/son-tra-marina-du-thuyen-aphrodite-s16-01-1024x576.jpg",
+    "credit": "Danang Fantasticity",
+    "alt": {
+      "zh": "Sơn Trà Marina 的海灣景觀",
+      "en": "Bay views at Son Tra Marina",
+      "vi": "Khung cảnh vịnh tại Sơn Trà Marina"
+    }
+  },
+  {
+    "id": "madam-khanh",
+    "matchTerms": [
+      "Madam Khanh"
+    ],
+    "localsrc": "assets/places/madam-khanh-480-a06d37101a.webp",
+    "src": "assets/places/madam-khanh-480-a06d37101a.webp",
+    "srcset": "assets/places/madam-khanh-240-a3268c4874.webp 240w, assets/places/madam-khanh-480-a06d37101a.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/madam-khanh-240-a3268c4874.webp",
+        "bytes": 5460,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/madam-khanh-480-a06d37101a.webp",
+        "bytes": 13646,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://madamkhanh.vn/",
+    "imageUrl": "https://madamkhanh.vn/images/banhmi-hero.webp",
+    "credit": "Madam Khanh",
+    "alt": {
+      "zh": "Madam Khanh 的越南法國麵包",
+      "en": "Bánh mì at Madam Khanh",
+      "vi": "Bánh mì Madam Khánh"
+    }
+  },
+  {
+    "id": "cao-lau-thanh",
+    "matchTerms": [
+      "Cao Lầu Thanh"
+    ],
+    "localsrc": "assets/places/cao-lau-thanh-480-d3ed792966.webp",
+    "src": "assets/places/cao-lau-thanh-480-d3ed792966.webp",
+    "srcset": "assets/places/cao-lau-thanh-240-50587b59ef.webp 240w, assets/places/cao-lau-thanh-480-d3ed792966.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/cao-lau-thanh-240-50587b59ef.webp",
+        "bytes": 4976,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/cao-lau-thanh-480-d3ed792966.webp",
+        "bytes": 14934,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://baodanang.vn/ve-hoi-an-an-cao-lau-3085652.html",
+    "imageUrl": "https://bqn.1cdn.vn/2019/01/05/images.baoquangnam.vn-dataimages-201901-original-_images1493896_tct_3745.jpg",
+    "credit": "Hồng Sơn / Báo Đà Nẵng",
+    "alt": {
+      "zh": "Cao Lầu Thanh 高樓麵店",
+      "en": "Cao Lầu Thanh noodle shop",
+      "vi": "Quán Cao Lầu Thanh"
+    }
+  },
+  {
+    "id": "faifo-coffee",
+    "matchTerms": [
+      "Faifo Coffee"
+    ],
+    "localsrc": "assets/places/faifo-coffee-480-e9d1365291.webp",
+    "src": "assets/places/faifo-coffee-480-e9d1365291.webp",
+    "srcset": "assets/places/faifo-coffee-240-a7e71646a1.webp 240w, assets/places/faifo-coffee-480-e9d1365291.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/faifo-coffee-240-a7e71646a1.webp",
+        "bytes": 7194,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/faifo-coffee-480-e9d1365291.webp",
+        "bytes": 19254,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://www.vietnameseiced.coffee/places/hoi-an/faifo-coffee/",
+    "imageUrl": "https://mia.vn/media/uploads/blog-du-lich/faifo-coffee-2-1785388797.jpg",
+    "credit": "Faifo Coffee / Mia.vn",
+    "alt": {
+      "zh": "Faifo Coffee 的古城屋頂視野",
+      "en": "Old-town rooftop views at Faifo Coffee",
+      "vi": "Góc nhìn mái ngói phố cổ từ Faifo Coffee"
+    }
+  },
+  {
+    "id": "song-leather",
+    "matchTerms": [
+      "Song Leather",
+      "皮拖鞋取件",
+      "必要時取皮拖鞋"
+    ],
+    "localsrc": "assets/places/song-leather-480-3d4eaf1cff.webp",
+    "src": "assets/places/song-leather-480-3d4eaf1cff.webp",
+    "srcset": "assets/places/song-leather-240-41eb5eec9b.webp 240w, assets/places/song-leather-480-3d4eaf1cff.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/song-leather-240-41eb5eec9b.webp",
+        "bytes": 6510,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/song-leather-480-3d4eaf1cff.webp",
+        "bytes": 18526,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://hoianlocal.com/business/song-leather/",
+    "imageUrl": "https://cdn.hoianlocal.com/2026/03/hoian_gal_2914_0-768x1024.jpg",
+    "credit": "Venue photos via Hoi An Local",
+    "alt": {
+      "zh": "Song Leather 皮件與訂製鞋店",
+      "en": "Song Leather custom leather shop",
+      "vi": "Cửa hàng đồ da đặt làm Song Leather"
+    }
+  },
+  {
+    "id": "cua-ngo",
+    "matchTerms": [
+      "Cửa Ngõ Café",
+      "Cua Ngo Cafe"
+    ],
+    "localsrc": "assets/places/cua-ngo-480-30039986e0.webp",
+    "src": "assets/places/cua-ngo-480-30039986e0.webp",
+    "srcset": "assets/places/cua-ngo-240-43be5c8427.webp 240w, assets/places/cua-ngo-480-30039986e0.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/cua-ngo-240-43be5c8427.webp",
+        "bytes": 11358,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/cua-ngo-480-30039986e0.webp",
+        "bytes": 38422,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://danang.coffee/cafe-cua-ngo-tran-bach-dang/",
+    "imageUrl": "https://danang.coffee/wp-content/uploads/2025/06/cua-ngo-cafe-cover.jpg",
+    "credit": "Danang Coffee",
+    "alt": {
+      "zh": "Cửa Ngõ Café 美溪分店",
+      "en": "Cửa Ngõ Café on Trần Bạch Đằng",
+      "vi": "Cửa Ngõ Café trên đường Trần Bạch Đằng"
+    }
+  },
+  {
+    "id": "tan-ky",
+    "matchTerms": [
+      "古城購票・進記古宅"
+    ],
+    "localsrc": "assets/places/tan-ky-480-714151f218.webp",
+    "src": "assets/places/tan-ky-480-714151f218.webp",
+    "srcset": "assets/places/tan-ky-240-1405c996d3.webp 240w, assets/places/tan-ky-480-714151f218.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/tan-ky-240-1405c996d3.webp",
+        "bytes": 7642,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/tan-ky-480-714151f218.webp",
+        "bytes": 25468,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://www.vietnamairlines.com/sa/en/plan-book/travel/travel-guide/pho-di-bo-hoi-an",
+    "imageUrl": "https://www.vietnamairlines.com/content/dam/legacy-site-assets/SEO-images/2025%20SEO/Traffic%20TA/MB/pho-di-bo-hoi-an/nha-co-tan-ky-mang-nhung-net-kien-truc-co-kinh.png",
+    "credit": "Vietnam Airlines Travel Guide",
+    "alt": {
+      "zh": "會安進記古宅",
+      "en": "Tan Ky Old House in Hoi An",
+      "vi": "Nhà cổ Tấn Ký Hội An"
+    }
+  },
+  {
+    "id": "fujian-hall",
+    "matchTerms": [
+      "福建會館",
+      "Fujian Assembly Hall"
+    ],
+    "localsrc": "assets/places/fujian-hall-480-2f331b1969.webp",
+    "src": "assets/places/fujian-hall-480-2f331b1969.webp",
+    "srcset": "assets/places/fujian-hall-240-c9462e4975.webp 240w, assets/places/fujian-hall-480-2f331b1969.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/fujian-hall-240-c9462e4975.webp",
+        "bytes": 8144,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/fujian-hall-480-2f331b1969.webp",
+        "bytes": 27220,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://www.vietnamairlines.com/sa/en/plan-book/travel/travel-guide/pho-di-bo-hoi-an",
+    "imageUrl": "https://www.vietnamairlines.com/content/dam/legacy-site-assets/SEO-images/2025%20SEO/Traffic%20TA/MB/pho-di-bo-hoi-an/hoi-quan-phuc-kien-noi-bat-voi-net-kien-truc-truyen-thong.png",
+    "credit": "Vietnam Airlines Travel Guide",
+    "alt": {
+      "zh": "會安福建會館",
+      "en": "Fujian Assembly Hall in Hoi An",
+      "vi": "Hội quán Phúc Kiến Hội An"
+    }
+  },
+  {
+    "id": "japanese-bridge",
+    "matchTerms": [
+      "日本橋",
+      "Japanese Covered Bridge"
+    ],
+    "localsrc": "assets/places/japanese-bridge-480-adaa63493e.webp",
+    "src": "assets/places/japanese-bridge-480-adaa63493e.webp",
+    "srcset": "assets/places/japanese-bridge-240-88c53483fc.webp 240w, assets/places/japanese-bridge-480-adaa63493e.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/japanese-bridge-240-88c53483fc.webp",
+        "bytes": 7410,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/japanese-bridge-480-adaa63493e.webp",
+        "bytes": 23228,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://www.vietnamairlines.com/sa/en/plan-book/travel/travel-guide/pho-di-bo-hoi-an",
+    "imageUrl": "https://www.vietnamairlines.com/content/dam/legacy-site-assets/SEO-images/2025%20SEO/Traffic%20TA/MB/pho-di-bo-hoi-an/den-hoi-an-du-khach-co-the-tham-quan-chua-cau-bieu-tuong-cua-pho-co.png",
+    "credit": "Vietnam Airlines Travel Guide",
+    "alt": {
+      "zh": "會安日本橋",
+      "en": "Japanese Covered Bridge in Hoi An",
+      "vi": "Chùa Cầu Hội An"
+    }
+  },
+  {
+    "id": "hoi-an-night",
+    "matchTerms": [
+      "燈籠夜景與夜市",
+      "Hoi An Night Market"
+    ],
+    "localsrc": "assets/places/hoi-an-night-480-d29d1a59e7.webp",
+    "src": "assets/places/hoi-an-night-480-d29d1a59e7.webp",
+    "srcset": "assets/places/hoi-an-night-240-12fc615dec.webp 240w, assets/places/hoi-an-night-480-d29d1a59e7.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/hoi-an-night-240-12fc615dec.webp",
+        "bytes": 9544,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/hoi-an-night-480-d29d1a59e7.webp",
+        "bytes": 24068,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300,
+    "sourceUrl": "https://www.vietnamairlines.com/sa/en/plan-book/travel/travel-guide/pho-di-bo-hoi-an",
+    "imageUrl": "https://www.vietnamairlines.com/content/dam/legacy-site-assets/SEO-images/2025%20SEO/Traffic%20TA/MB/pho-di-bo-hoi-an/tha-den-hoa-dang-trai-nghiem-khong-the-bo-lo-khi-den-hoi-an.png",
+    "credit": "Vietnam Airlines Travel Guide",
+    "alt": {
+      "zh": "會安河岸燈籠夜景",
+      "en": "Lantern-lit riverside in Hoi An",
+      "vi": "Phố ven sông Hội An rực đèn lồng"
+    }
+  },
+  {
+    "id": "bana-cable-car",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/BaNaHillsCableCar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:BaNaHillsCableCar.jpg",
+    "credit": "vtt / Wikimedia Commons",
+    "alt": {
+      "zh": "巴拿山纜車",
+      "en": "Cable car at Ba Na Hills",
+      "vi": "Cáp treo Bà Nà Hills"
+    },
+    "matchTerms": [
+      "巴拿山纜車",
+      "包車出發前往巴拿山",
+      "準備搭纜車下山"
+    ],
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "localsrc": "assets/places/bana-cable-car-480-609bd7e37a.webp",
+    "src": "assets/places/bana-cable-car-480-609bd7e37a.webp",
+    "srcset": "assets/places/bana-cable-car-240-079e25c221.webp 240w, assets/places/bana-cable-car-480-609bd7e37a.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/bana-cable-car-240-079e25c221.webp",
+        "bytes": 4696,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/bana-cable-car-480-609bd7e37a.webp",
+        "bytes": 14720,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300
+  },
+  {
+    "id": "da-nang-airport",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Da_Nang_International_Airport%2C_Vietnam.jpg/960px-Da_Nang_International_Airport%2C_Vietnam.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Da_Nang_International_Airport,_Vietnam.jpg",
+    "credit": "Gary Todd / Wikimedia Commons",
+    "alt": {
+      "zh": "峴港國際機場",
+      "en": "Da Nang International Airport",
+      "vi": "Sân bay quốc tế Đà Nẵng"
+    },
+    "matchTerms": [
+      "抵達峴港、入境",
+      "機場換匯",
+      "取行李、前往機場",
+      "抵達機場、辦理登機",
+      "峴港起飛"
+    ],
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "localsrc": "assets/places/da-nang-airport-480-e434d7e44d.webp",
+    "src": "assets/places/da-nang-airport-480-e434d7e44d.webp",
+    "srcset": "assets/places/da-nang-airport-240-2e66a7fd5c.webp 240w, assets/places/da-nang-airport-480-e434d7e44d.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/da-nang-airport-240-2e66a7fd5c.webp",
+        "bytes": 3268,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/da-nang-airport-480-e434d7e44d.webp",
+        "bytes": 11046,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300
+  },
+  {
+    "id": "taoyuan-t2",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Taiwan_Taoyuan_International_Airport_Terminal_2_Check-in_Hall_20200815.jpg/960px-Taiwan_Taoyuan_International_Airport_Terminal_2_Check-in_Hall_20200815.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taiwan_Taoyuan_International_Airport_Terminal_2_Check-in_Hall_20200815.jpg",
+    "credit": "Cheng-en Cheng / Wikimedia Commons",
+    "alt": {
+      "zh": "桃園機場第二航廈報到大廳",
+      "en": "Terminal 2 check-in hall at Taoyuan Airport",
+      "vi": "Sảnh làm thủ tục Nhà ga 2 sân bay Đào Viên"
+    },
+    "matchTerms": [
+      "抵達桃園機場第二航廈",
+      "桃園出發",
+      "抵達桃園"
+    ],
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "localsrc": "assets/places/taoyuan-t2-480-1a54e2f4d0.webp",
+    "src": "assets/places/taoyuan-t2-480-1a54e2f4d0.webp",
+    "srcset": "assets/places/taoyuan-t2-240-ed4e61ffd3.webp 240w, assets/places/taoyuan-t2-480-1a54e2f4d0.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/taoyuan-t2-240-ed4e61ffd3.webp",
+        "bytes": 8746,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/taoyuan-t2-480-1a54e2f4d0.webp",
+        "bytes": 28796,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300
+  },
+  {
+    "id": "voco-ma-belle",
+    "imageUrl": "https://www.ihgplc.com/~/media/Images/I/Ihg-Plc/images/news/2023/xin-chao-from-danang-1.jpg",
+    "sourceUrl": "https://www.ihgplc.com/en/news-and-media/news-releases/2023/xin-chao-from-danang-ihg-hotels-and-resorts-debuts-voco-hotels-in-vietnam",
+    "credit": "IHG Hotels & Resorts",
+    "alt": {
+      "zh": "voco Ma Belle Danang 飯店",
+      "en": "voco Ma Belle Danang hotel",
+      "vi": "Khách sạn voco Ma Belle Danang"
+    },
+    "matchTerms": [
+      "voco 飯店入住",
+      "抵達峴港・飯店寄放行李",
+      "返回飯店休息",
+      "早餐、整理行李",
+      "voco Ma Belle Danang"
+    ],
+    "localsrc": "assets/places/voco-ma-belle-480-458fe37784.webp",
+    "src": "assets/places/voco-ma-belle-480-458fe37784.webp",
+    "srcset": "assets/places/voco-ma-belle-240-f0c7a26f32.webp 240w, assets/places/voco-ma-belle-480-458fe37784.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/voco-ma-belle-240-f0c7a26f32.webp",
+        "bytes": 5362,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/voco-ma-belle-480-458fe37784.webp",
+        "bytes": 15346,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300
+  },
+  {
+    "id": "bep-cuon",
+    "imageUrl": "https://prod-pics.guide.michelin.com/api/public/content/8fc74ce323d44a22a386278df74c415f.jpeg?format=webp&h=500&w=500",
+    "sourceUrl": "https://guide.michelin.com/th/en/da-nang-region/da-nang_2984390/restaurant/bep-cuon",
+    "credit": "Bếp Cuốn / MICHELIN Guide",
+    "alt": {
+      "zh": "Bếp Cuốn 餐廳",
+      "en": "Bếp Cuốn restaurant",
+      "vi": "Nhà hàng Bếp Cuốn"
+    },
+    "matchTerms": [
+      "Bếp Cuốn",
+      "Bep Cuon"
+    ],
+    "localsrc": "assets/places/bep-cuon-480-699ca93077.webp",
+    "src": "assets/places/bep-cuon-480-699ca93077.webp",
+    "srcset": "assets/places/bep-cuon-240-5b5a4271b7.webp 240w, assets/places/bep-cuon-480-699ca93077.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/bep-cuon-240-5b5a4271b7.webp",
+        "bytes": 10138,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/bep-cuon-480-699ca93077.webp",
+        "bytes": 33280,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300
+  },
+  {
+    "id": "bale-well",
+    "imageUrl": "https://hoiandaytrip.com/wp-content/uploads/2026/10/bale-well-restaurant-hoi-an-5.jpg",
+    "sourceUrl": "https://hoiandaytrip.com/bale-well-restaurant-hoi-an/",
+    "credit": "Dang Cong Loi, Dao Xuan Son, Tam Le & others / Hoi An Day Trip",
+    "alt": {
+      "zh": "Bale Well Restaurant",
+      "en": "Bale Well Restaurant",
+      "vi": "Nhà hàng Bale Well"
+    },
+    "matchTerms": [
+      "Bale Well Restaurant"
+    ],
+    "localsrc": "assets/places/bale-well-480-9e3255bee2.webp",
+    "src": "assets/places/bale-well-480-9e3255bee2.webp",
+    "srcset": "assets/places/bale-well-240-43b0bde09b.webp 240w, assets/places/bale-well-480-9e3255bee2.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/bale-well-240-43b0bde09b.webp",
+        "bytes": 10962,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/bale-well-480-9e3255bee2.webp",
+        "bytes": 37188,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300
+  },
+  {
+    "id": "cuong-basket-boat",
+    "imageUrl": "https://pinrokimg.com/content/place-photos/ChIJxwizZwANQjER7qeLHAEkciI/01_b5416511.jpg",
+    "sourceUrl": "https://rockpin.ai/ja-jp/ホイアン/アクティビティ/coconut-basket-boat-tour-with-cuong",
+    "credit": "Venue photo via Rockpin",
+    "alt": {
+      "zh": "Cuong 的會安椰子船體驗",
+      "en": "Coconut basket boat experience with Cuong in Hoi An",
+      "vi": "Trải nghiệm thuyền thúng cùng Cuong tại Hội An"
+    },
+    "matchTerms": [
+      "迦南島椰子船",
+      "Coconut Basket Boat Tour with Cuong"
+    ],
+    "localsrc": "assets/places/cuong-basket-boat-480-21dd819810.webp",
+    "src": "assets/places/cuong-basket-boat-480-21dd819810.webp",
+    "srcset": "assets/places/cuong-basket-boat-240-1caf558c02.webp 240w, assets/places/cuong-basket-boat-480-21dd819810.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/cuong-basket-boat-240-1caf558c02.webp",
+        "bytes": 9504,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/cuong-basket-boat-480-21dd819810.webp",
+        "bytes": 30228,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300
+  },
+  {
+    "id": "an-bang",
+    "imageUrl": "https://danangfantasticity.com/wp-content/uploads/2026/07/bien-an-bang-3-1024x576.jpg",
+    "sourceUrl": "https://danangfantasticity.com/en/enjoy-da-nang-at-two-beaches-named-among-lonely-planets-10-best-beaches-in-vietnam",
+    "credit": "Danang Fantasticity",
+    "alt": {
+      "zh": "會安安邦海灘",
+      "en": "An Bang Beach in Hoi An",
+      "vi": "Bãi biển An Bàng Hội An"
+    },
+    "matchTerms": [
+      "安邦海灘",
+      "An Bang Beach"
+    ],
+    "localsrc": "assets/places/an-bang-480-04b1df1df8.webp",
+    "src": "assets/places/an-bang-480-04b1df1df8.webp",
+    "srcset": "assets/places/an-bang-240-21881d435f.webp 240w, assets/places/an-bang-480-04b1df1df8.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/an-bang-240-21881d435f.webp",
+        "bytes": 4786,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/an-bang-480-04b1df1df8.webp",
+        "bytes": 13934,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300
+  },
+  {
+    "id": "voco-pool",
+    "imageUrl": "https://digital.ihg.com/is/image/ihg/voco-da-nang-city-9096373071-4x3",
+    "sourceUrl": "https://www.ihg.com/voco/hotels/us/en/da-nang-city/dadmb/hoteldetail/amenities",
+    "credit": "IHG / voco Ma Belle Danang",
+    "alt": {
+      "zh": "voco Ma Belle Danang 的頂樓泳池與海景",
+      "en": "Rooftop pool and sea views at voco Ma Belle Danang",
+      "vi": "Bể bơi sân thượng và tầm nhìn biển tại voco Ma Belle Danang"
+    },
+    "matchTerms": [
+      "頂樓泳池・海景休息",
+      "voco Ma Belle Danang"
+    ],
+    "localsrc": "assets/places/voco-pool-480-0b38d671dc.webp",
+    "src": "assets/places/voco-pool-480-0b38d671dc.webp",
+    "srcset": "assets/places/voco-pool-240-c92b5a6d3b.webp 240w, assets/places/voco-pool-480-0b38d671dc.webp 480w",
+    "variants": {
+      "240": {
+        "src": "assets/places/voco-pool-240-c92b5a6d3b.webp",
+        "bytes": 3978,
+        "width": 240,
+        "height": 150
+      },
+      "480": {
+        "src": "assets/places/voco-pool-480-0b38d671dc.webp",
+        "bytes": 12010,
+        "width": 480,
+        "height": 300
+      }
+    },
+    "width": 480,
+    "height": 300
+  }
+]

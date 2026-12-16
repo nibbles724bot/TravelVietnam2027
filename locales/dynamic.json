@@ -1,0 +1,226 @@
+{
+  "已開啟": {
+    "en": "Opened ",
+    "vi": "Đã mở "
+  },
+  "旅程總覽": {
+    "en": "Trip overview",
+    "vi": "Tổng quan chuyến đi"
+  },
+  "已複製店名／地址": {
+    "en": "Place name/address copied",
+    "vi": "Đã sao chép tên địa điểm/địa chỉ"
+  },
+  "旅途中": {
+    "en": "On the trip",
+    "vi": "Trong chuyến đi"
+  },
+  "旅程已結束": {
+    "en": "Trip completed",
+    "vi": "Chuyến đi đã kết thúc"
+  },
+  "越南電子簽證": {
+    "en": "Vietnam e-visa",
+    "vi": "Thị thực điện tử Việt Nam"
+  },
+  "出發前優先完成": {
+    "en": "Complete this first before departure",
+    "vi": "Ưu tiên hoàn thành trước khi khởi hành"
+  },
+  "峴港至會安包車": {
+    "en": "Private car from Da Nang to Hoi An",
+    "vi": "Xe riêng từ Đà Nẵng đến Hội An"
+  },
+  "03/01｜五行山後前往會安": {
+    "en": "03/01 | Continue to Hoi An after Marble Mountains",
+    "vi": "01/03 | Đến Hội An sau khi tham quan Ngũ Hành Sơn"
+  },
+  "會安至峴港包車": {
+    "en": "Private car from Hoi An to Da Nang",
+    "vi": "Xe riêng từ Hội An đến Đà Nẵng"
+  },
+  "03/03｜飯店寄放行李": {
+    "en": "03/03 | Leave luggage at the hotel",
+    "vi": "03/03 | Gửi hành lý tại khách sạn"
+  },
+  "購買 eSIM": {
+    "en": "Buy an eSIM",
+    "vi": "Mua eSIM"
+  },
+  "出發前購買，保存安裝與啟用資訊": {
+    "en": "Buy before departure and save the installation and activation details",
+    "vi": "Mua trước khi khởi hành, lưu lại thông tin cài đặt và kích hoạt"
+  },
+  "單次入境 Single Entry｜": {
+    "en": "Single entry | ",
+    "vi": "Nhập cảnh một lần | "
+  },
+  "最長 90 天（依核准日期）": {
+    "en": "Up to 90 days (subject to the approved dates)",
+    "vi": "Tối đa 90 ngày (theo thời hạn được phê duyệt)"
+  },
+  "建議申請時間：出發前 3–4 週": {
+    "en": "Recommended application time: 3–4 weeks before departure",
+    "vi": "Thời điểm nên nộp hồ sơ: trước khi khởi hành 3–4 tuần"
+  },
+  "完成": {
+    "en": "Complete",
+    "vi": "Hoàn thành"
+  },
+  "預約海景座位": {
+    "en": "reserve a sea-view table",
+    "vi": "đặt bàn có tầm nhìn ra biển"
+  },
+  "預約四手按摩": {
+    "en": "book a four-hand massage",
+    "vi": "đặt lịch mát-xa bốn tay"
+  },
+  "預約": {
+    "en": "book",
+    "vi": "đặt chỗ"
+  },
+  "安排": {
+    "en": "arrange",
+    "vi": "sắp xếp"
+  },
+  "再次確認": {
+    "en": "reconfirm",
+    "vi": "xác nhận lại"
+  },
+  "確認天氣、票種與購票方式": {
+    "en": "check the weather, ticket options and how to buy tickets",
+    "vi": "kiểm tra thời tiết, loại vé và cách mua vé"
+  },
+  "辦理": {
+    "en": "apply",
+    "vi": "nộp hồ sơ"
+  },
+  "本趟建議 01/30–02/06 送件": {
+    "en": "For this trip, submit the application between 01/30 and 02/06",
+    "vi": "Với chuyến đi này, nên nộp hồ sơ từ 30/01 đến 06/02"
+  },
+  "02/26–02/27 確認天氣與票種；可當天現場購票": {
+    "en": "02/26–02/27: check the weather and ticket options; tickets can be bought on site on the day",
+    "vi": "26/02–27/02: kiểm tra thời tiết và loại vé; có thể mua vé trực tiếp trong ngày"
+  },
+  "辦理電子簽證，安排兩段跨城包車。": {
+    "en": "Apply for the e-visa and arrange private cars for both intercity trips.",
+    "vi": "Nộp hồ sơ thị thực điện tử và sắp xếp xe riêng cho hai chặng di chuyển giữa các thành phố."
+  },
+  "處理預約與 eSIM；巴拿山門票可先看天氣，再決定線上或現場購票。": {
+    "en": "Arrange bookings and the eSIM. For Ba Na Hills tickets, check the weather before deciding whether to buy online or on site.",
+    "vi": "Hoàn tất đặt chỗ và mua eSIM; với vé Bà Nà Hills, xem thời tiết trước rồi quyết định mua trực tuyến hay tại chỗ."
+  },
+  "旅途中再次確認隔日集合位置與預約內容。": {
+    "en": "During the trip, reconfirm the next day’s meeting point and booking details.",
+    "vi": "Trong chuyến đi, xác nhận lại điểm hẹn và nội dung đặt chỗ cho ngày hôm sau."
+  },
+  "本月": {
+    "en": "This month",
+    "vi": "Tháng này"
+  },
+  "下個月": {
+    "en": "Next month",
+    "vi": "Tháng sau"
+  },
+  "出發前": {
+    "en": "Before departure",
+    "vi": "Trước khi khởi hành"
+  },
+  "先前待辦": {
+    "en": "Earlier tasks",
+    "vi": "Việc cần làm từ trước"
+  },
+  "提前安排": {
+    "en": "Plan ahead",
+    "vi": "Sắp xếp sớm"
+  },
+  "全部待辦已完成": {
+    "en": "All tasks completed",
+    "vi": "Đã hoàn thành tất cả việc cần làm"
+  },
+  "暫無待辦": {
+    "en": "No tasks for now",
+    "vi": "Hiện chưa có việc cần làm"
+  },
+  "待辦已處理": {
+    "en": "Tasks handled",
+    "vi": "Đã xử lý việc cần làm"
+  },
+  "已處理": {
+    "en": "Handled",
+    "vi": "Đã xử lý"
+  },
+  "標記已處理：": {
+    "en": "Mark as handled: ",
+    "vi": "Đánh dấu đã xử lý: "
+  },
+  "停留 90 分鐘": {
+    "en": "Allow 90 minutes",
+    "vi": "Dành 90 phút"
+  },
+  "建議停留 45–60 分鐘": {
+    "en": "Recommended visit: 45–60 minutes",
+    "vi": "Nên dành 45–60 phút tham quan"
+  },
+  "建議停留約 90 分鐘；前往 Laluna 預留 40 分鐘": {
+    "en": "Recommended visit: about 90 minutes; allow 40 minutes to reach Laluna",
+    "vi": "Nên dành khoảng 90 phút tham quan; dự trù 40 phút để đến Laluna"
+  },
+  "挑款、量腳預留 30–60 分鐘": {
+    "en": "Allow 30–60 minutes to choose a style and have your feet measured",
+    "vi": "Dự trù 30–60 phút để chọn mẫu và đo chân"
+  },
+  "購票與參觀時間保留彈性，不必每站待滿": {
+    "en": "Keep ticket purchase and visit times flexible; there is no need to use the full time at every stop",
+    "vi": "Linh hoạt thời gian mua vé và tham quan; không cần ở đủ thời gian dự kiến tại từng điểm"
+  },
+  "可依參觀進度調整，再前往 Faifo Coffee": {
+    "en": "Adjust to your sightseeing pace, then continue to Faifo Coffee",
+    "vi": "Điều chỉnh theo tiến độ tham quan rồi đến Faifo Coffee"
+  },
+  "活動與報到預留約 60–90 分鐘": {
+    "en": "Allow about 60–90 minutes for check-in and the activity",
+    "vi": "Dự trù khoảng 60–90 phút để có mặt làm thủ tục và tham gia hoạt động"
+  },
+  "午餐、咖啡與拍照合計約兩小時；前往海灘預留 20 分鐘": {
+    "en": "Allow about two hours for lunch, coffee and photos, plus 20 minutes to reach the beach",
+    "vi": "Dành tổng cộng khoảng hai tiếng để ăn trưa, uống cà phê và chụp ảnh; dự trù 20 phút để đến bãi biển"
+  },
+  "16:00 出發；到 La Spa 預留約 20–30 分鐘及報到時間": {
+    "en": "Leave at 16:00; allow about 20–30 minutes to reach La Spa, plus check-in time",
+    "vi": "Khởi hành lúc 16:00; dự trù khoảng 20–30 phút để đến La Spa và thêm thời gian làm thủ tục"
+  },
+  "建議停留 40–60 分鐘": {
+    "en": "Recommended visit: 40–60 minutes",
+    "vi": "Nên dành 40–60 phút tham quan"
+  },
+  "逛街與咖啡約 60–90 分鐘；過橋用餐交通約 10–20 分鐘": {
+    "en": "Allow about 60–90 minutes for shopping and coffee, then about 10–20 minutes to cross the bridge for dinner",
+    "vi": "Dành khoảng 60–90 phút mua sắm và uống cà phê; đi qua cầu để ăn tối mất khoảng 10–20 phút"
+  },
+  "建議散步 30–45 分鐘，再搭車前往晚餐": {
+    "en": "Walk for about 30–45 minutes, then take a car to dinner",
+    "vi": "Nên đi dạo 30–45 phút rồi đi xe đến nơi ăn tối"
+  },
+  "每日分段導航": {
+    "en": "Daily route segments",
+    "vi": "Chỉ đường theo chặng trong ngày"
+  },
+  "開啟 ": {
+    "en": "Open ",
+    "vi": "Mở "
+  },
+  "致電 ": {
+    "en": "Call ",
+    "vi": "Gọi "
+  },
+  "複製 ": {
+    "en": "Copy ",
+    "vi": "Sao chép "
+  },
+  "待預約": {
+    "en": "Reservation pending",
+    "vi": "Chưa đặt chỗ"
+  }
+}
