@@ -747,33 +747,32 @@
       "Cửa Ngõ Café",
       "Cua Ngo Cafe"
     ],
-    "localsrc": "assets/places/cua-ngo-480-30039986e0.webp",
-    "src": "assets/places/cua-ngo-480-30039986e0.webp",
-    "srcset": "assets/places/cua-ngo-240-43be5c8427.webp 240w, assets/places/cua-ngo-480-30039986e0.webp 480w",
+    "localsrc": "assets/places/cua-ngo-collage-345-c524e80fa1.webp",
+    "src": "assets/places/cua-ngo-collage-345-c524e80fa1.webp",
+    "srcset": "assets/places/cua-ngo-collage-240-bef0ff2f5b.webp 240w, assets/places/cua-ngo-collage-345-c524e80fa1.webp 345w",
     "variants": {
       "240": {
-        "src": "assets/places/cua-ngo-240-43be5c8427.webp",
-        "bytes": 11358,
+        "src": "assets/places/cua-ngo-collage-240-bef0ff2f5b.webp",
+        "bytes": 12380,
         "width": 240,
-        "height": 150
+        "height": 205
       },
-      "480": {
-        "src": "assets/places/cua-ngo-480-30039986e0.webp",
-        "bytes": 38422,
-        "width": 480,
-        "height": 300
+      "345": {
+        "src": "assets/places/cua-ngo-collage-345-c524e80fa1.webp",
+        "bytes": 21960,
+        "width": 345,
+        "height": 295
       }
     },
-    "width": 480,
-    "height": 300,
-    "sourceUrl": "https://danang.coffee/cafe-cua-ngo-tran-bach-dang/",
-    "imageUrl": "https://danang.coffee/wp-content/uploads/2025/06/cua-ngo-cafe-cover.jpg",
-    "credit": "Danang Coffee",
+    "width": 345,
+    "height": 295,
+    "credit": "使用者提供",
     "alt": {
-      "zh": "Cửa Ngõ Café 美溪分店",
-      "en": "Cửa Ngõ Café on Trần Bạch Đằng",
-      "vi": "Cửa Ngõ Café trên đường Trần Bạch Đằng"
-    }
+      "zh": "Cửa Ngõ Café：摩洛哥風階梯、入口與飲品拼圖",
+      "en": "Cửa Ngõ Café: a collage of Moroccan-style stairs, entrance and drinks",
+      "vi": "Cửa Ngõ Café: ảnh ghép cầu thang phong cách Maroc, lối vào và đồ uống"
+    },
+    "userProvided": true
   },
   {
     "id": "tan-ky",

@@ -55,7 +55,8 @@
   }
   function creditFor(photo) {
     const label=document.createElement('span');label.textContent='照片來源：';
-    const link=document.createElement('a');link.href=photo.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';link.textContent=photo.credit;
+    const link=document.createElement(photo.sourceUrl?'a':'span');link.textContent=photo.credit;
+    if(photo.sourceUrl){link.href=photo.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';}
     const fragment=document.createDocumentFragment();fragment.append(label,link);
     if(photo.licenseUrl){const license=document.createElement('a');license.href=photo.licenseUrl;license.target='_blank';license.rel='noopener noreferrer';license.textContent=photo.license;fragment.append(' · ',license);}
     return fragment;
