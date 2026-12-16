@@ -608,36 +608,37 @@
     }
   },
   {
-    "id": "madam-khanh",
+    "id": "banh-mi-phuong",
     "matchTerms": [
-      "Madam Khanh"
+      "Bánh Mì Phượng",
+      "Banh Mi Phuong"
     ],
-    "localsrc": "assets/places/madam-khanh-480-a06d37101a.webp",
-    "src": "assets/places/madam-khanh-480-a06d37101a.webp",
-    "srcset": "assets/places/madam-khanh-240-a3268c4874.webp 240w, assets/places/madam-khanh-480-a06d37101a.webp 480w",
+    "localsrc": "assets/places/banh-mi-phuong-480-362c7cee7b.webp",
+    "src": "assets/places/banh-mi-phuong-480-362c7cee7b.webp",
+    "srcset": "assets/places/banh-mi-phuong-240-0f85b18b77.webp 240w, assets/places/banh-mi-phuong-480-362c7cee7b.webp 480w",
     "variants": {
       "240": {
-        "src": "assets/places/madam-khanh-240-a3268c4874.webp",
-        "bytes": 5460,
+        "src": "assets/places/banh-mi-phuong-240-0f85b18b77.webp",
+        "bytes": 12746,
         "width": 240,
         "height": 150
       },
       "480": {
-        "src": "assets/places/madam-khanh-480-a06d37101a.webp",
-        "bytes": 13646,
+        "src": "assets/places/banh-mi-phuong-480-362c7cee7b.webp",
+        "bytes": 40444,
         "width": 480,
         "height": 300
       }
     },
     "width": 480,
     "height": 300,
-    "sourceUrl": "https://madamkhanh.vn/",
-    "imageUrl": "https://madamkhanh.vn/images/banhmi-hero.webp",
-    "credit": "Madam Khanh",
+    "sourceUrl": "https://csdl.vietnamtourism.gov.vn/rest/?item=2190",
+    "imageUrl": "https://csdl.vietnamtourism.gov.vn/uploads/logo/01_3/CSDLNHAHANG2020/QUANGNAM/banh-my-phuong-5.jpg",
+    "credit": "Cơ sở dữ liệu Du lịch Việt Nam",
     "alt": {
-      "zh": "Madam Khanh 的越南法國麵包",
-      "en": "Bánh mì at Madam Khanh",
-      "vi": "Bánh mì Madam Khánh"
+      "zh": "會安 Bánh Mì Phượng（鳳凰法國麵包）店面",
+      "en": "Bánh Mì Phượng sandwich shop in Hoi An",
+      "vi": "Tiệm Bánh Mì Phượng tại Hội An"
     }
   },
   {

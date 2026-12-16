@@ -475,9 +475,9 @@
     "en": "Hoi An Ancient Town",
     "vi": "Phố cổ Hội An"
   },
-  "夜市・Madam Khanh": {
-    "en": "Night market · Madam Khanh",
-    "vi": "Chợ đêm · Madam Khanh"
+  "夜市・Bánh Mì Phượng": {
+    "en": "Night market · Bánh Mì Phượng",
+    "vi": "Chợ đêm · Bánh Mì Phượng"
   },
   "飯店 → 五行山 → Laluna 飯店": {
     "en": "Hotel → Marble Mountains → Laluna hotel",
@@ -491,9 +491,9 @@
     "en": "Hoi An Ancient Town walk",
     "vi": "Đi dạo Phố cổ Hội An"
   },
-  "Laluna → 高樓麵 → Song Leather → 進記古宅 → 福建會館 → Faifo Coffee → Madam Khanh → 夜市": {
-    "en": "Laluna → Cao lầu noodles → Song Leather → Tan Ky Old House → Fujian Assembly Hall → Faifo Coffee → Madam Khanh → Night market",
-    "vi": "Laluna → Cao lầu → Song Leather → Nhà cổ Tấn Ký → Hội quán Phúc Kiến → Faifo Coffee → Madam Khanh → Chợ đêm"
+  "Laluna → 高樓麵 → Song Leather → 進記古宅 → 福建會館 → Faifo Coffee → Bánh Mì Phượng → 夜市": {
+    "en": "Laluna → Cao lầu noodles → Song Leather → Tan Ky Old House → Fujian Assembly Hall → Faifo Coffee → Bánh Mì Phượng → Night market",
+    "vi": "Laluna → Cao lầu → Song Leather → Nhà cổ Tấn Ký → Hội quán Phúc Kiến → Faifo Coffee → Bánh Mì Phượng → Chợ đêm"
   },
   "在 Google 地圖開啟會安古城散步的步行路線": {
     "en": "Open the Hoi An Ancient Town walking route in Google Maps",
@@ -654,5 +654,9 @@
   "日蝕廣場地圖 ↗": {
     "en": "Eclipse Square map ↗",
     "vi": "Bản đồ Quảng trường Nhật Thực ↗"
+  },
+  "Bánh Mì Phượng（鳳凰法國麵包）": {
+    "en": "Bánh Mì Phượng",
+    "vi": "Bánh Mì Phượng"
   }
 }
