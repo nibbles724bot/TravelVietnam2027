@@ -1544,7 +1544,7 @@ const bookingExtras = [
  ['越南電子簽證', '出發前優先完成', '2027-01-30', 'overview'],
  ['峴港至會安包車', '03/01｜五行山後前往會安', '2027-02-20', 'd3'],
  ['會安至峴港包車', '03/03｜飯店寄放行李', '2027-02-22', 'd5'],
- ['購買 eSIM', '出發前購買，保存安裝與啟用資訊', '2027-02-20', 'overview']
+ ['買 Klook eSIM', '出發前購買，保存安裝與啟用資訊', '2027-02-20', 'overview']
 ];
 for (const [title, note, deadline, day] of bookingExtras) {
  const row = document.createElement('li');
@@ -1555,6 +1555,7 @@ for (const [title, note, deadline, day] of bookingExtras) {
  label.textContent = title;
  const detail = document.createElement('small');
  detail.textContent = note;
+ if (title === '買 Klook eSIM') row.dataset.taskKey = '購買 eSIM出發前購買，保存安裝與啟用資訊';
  if (title === '越南電子簽證') {
    // Preserve the original completion key when adding richer visa information.
    row.dataset.taskKey = '越南電子簽證出發前優先完成';
@@ -1857,7 +1858,7 @@ for (const node of [...emergencyExtra.children]) {
 }
 
 </script>
-<script src="assets/i18n-data-3c99a39027a6.js"></script>
+<script src="assets/i18n-data-e6d2fc2002cd.js"></script>
 <script src="place-photos.js?v=b494e88a5d2a"></script>
 <script src="i18n.js?v=337781fcd979"></script>
 </html>
