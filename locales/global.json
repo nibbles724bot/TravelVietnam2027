@@ -570,5 +570,9 @@
   "店名或地址": {
     "en": "Place name or address",
     "vi": "Tên địa điểm hoặc địa chỉ"
+  },
+  "自備餐具": {
+    "en": "Reusable cutlery",
+    "vi": "Bộ dụng cụ ăn uống cá nhân"
   }
 }

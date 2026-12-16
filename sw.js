@@ -1,5 +1,5 @@
 const CACHE='vietnam2027-v4';
-const ASSETS=['/','/Vietnam_2027_Mobile_Itinerary.html','/vietnam-illustrated-map.png','/app-icon.png','/manifest.webmanifest','/i18n.js?v=337781fcd979','/place-photos.js?v=b494e88a5d2a','/assets/i18n-data-35899f7118a5.js'];
+const ASSETS=['/','/Vietnam_2027_Mobile_Itinerary.html','/vietnam-illustrated-map.png','/app-icon.png','/manifest.webmanifest','/i18n.js?v=337781fcd979','/place-photos.js?v=b494e88a5d2a','/assets/i18n-data-cb6bbdca9c66.js'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(ASSETS)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('vietnam2027-')&&key!==CACHE).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',event=>{
