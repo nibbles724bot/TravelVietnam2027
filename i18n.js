@@ -7,6 +7,11 @@
   const missing = new Set();
   const attributes = ['aria-label', 'alt', 'title', 'placeholder'];
   const picker = document.getElementById('language-select');
+  const languagePicker = document.getElementById('language-picker');
+  const languageTrigger = document.getElementById('language-trigger');
+  const languageMenu = document.getElementById('language-menu');
+  const languageCurrent = document.getElementById('language-current');
+  const languageOptions = [...document.querySelectorAll('[data-language-option]')];
   let language = 'zh-Hant';
   let phrasePattern;
   const hasChinese = value => /[\u3400-\u9fff]/u.test(value);
@@ -112,6 +117,8 @@
     missing.clear();
     document.documentElement.lang = next;
     if (picker) picker.value = next;
+    if (languageCurrent) { languageCurrent.textContent = names[next]; languageCurrent.lang = next; }
+    for (const option of languageOptions) option.setAttribute('aria-checked', String(option.dataset.languageOption === next));
     visit(document.documentElement);
     if (save) { try { localStorage.setItem('vn2027-language', next); } catch {} }
     const url = new URL(location.href);
@@ -135,6 +142,55 @@
   try { language = queryLanguage || localStorage.getItem('vn2027-language') || 'zh-Hant'; } catch { language = queryLanguage || 'zh-Hant'; }
   setLanguage(language, {save:!!queryLanguage, announce:false});
   picker?.addEventListener('change', () => setLanguage(picker.value));
+  function closeLanguageMenu(restoreFocus = false) {
+    if (!languageMenu || languageMenu.hidden) return;
+    languageMenu.hidden = true;
+    languageTrigger?.setAttribute('aria-expanded', 'false');
+    if (restoreFocus) languageTrigger?.focus({preventScroll:true});
+  }
+  function openLanguageMenu(index) {
+    if (!languageMenu) return;
+    languageMenu.hidden = false;
+    languageTrigger.setAttribute('aria-expanded', 'true');
+    const selected = languageOptions.findIndex(option => option.dataset.languageOption === language);
+    languageOptions[index ?? Math.max(selected, 0)]?.focus({preventScroll:true});
+  }
+  languageTrigger?.addEventListener('click', () => {
+    if (languageMenu.hidden) openLanguageMenu();
+    else closeLanguageMenu(true);
+  });
+  languageTrigger?.addEventListener('keydown', event => {
+    if (!['ArrowDown','ArrowUp'].includes(event.key)) return;
+    event.preventDefault();
+    openLanguageMenu(event.key === 'ArrowUp' ? languageOptions.length - 1 : undefined);
+  });
+  for (const option of languageOptions) {
+    option.addEventListener('click', () => {
+      setLanguage(option.dataset.languageOption);
+      closeLanguageMenu(true);
+    });
+  }
+  languagePicker?.addEventListener('keydown', event => {
+    if (languageMenu.hidden) return;
+    if (event.key === 'Escape') {
+      event.preventDefault();event.stopPropagation();closeLanguageMenu(true);return;
+    }
+    if (event.key === 'Tab') {
+      requestAnimationFrame(() => closeLanguageMenu());return;
+    }
+    if (!languageMenu.contains(event.target)) return;
+    const index = languageOptions.indexOf(document.activeElement);
+    const destinations = {ArrowDown:(index+1)%languageOptions.length,ArrowUp:(index-1+languageOptions.length)%languageOptions.length,Home:0,End:languageOptions.length-1};
+    if (!(event.key in destinations)) return;
+    event.preventDefault();languageOptions[destinations[event.key]]?.focus();
+  });
+  document.addEventListener('pointerdown', event => {
+    if (!languagePicker?.contains(event.target)) closeLanguageMenu();
+  });
+  languagePicker?.addEventListener('focusout', event => {
+    if (!languagePicker.contains(event.relatedTarget)) closeLanguageMenu();
+  });
+
   window.addEventListener('popstate', () => {
     const explicitLanguage = new URLSearchParams(location.search).get('lang');
     if (supported.includes(explicitLanguage) && explicitLanguage !== language) setLanguage(explicitLanguage, {announce:false});
