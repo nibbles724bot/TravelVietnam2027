@@ -54,6 +54,7 @@
     return dialog;
   }
   function creditFor(photo) {
+    if(photo.userProvided)return document.createDocumentFragment();
     const label=document.createElement('span');label.textContent='照片來源：';
     const link=document.createElement(photo.sourceUrl?'a':'span');link.textContent=photo.credit;
     if(photo.sourceUrl){link.href=photo.sourceUrl;link.target='_blank';link.rel='noopener noreferrer';}
@@ -78,9 +79,9 @@
       trigger=button;const modal=photoDialog();
       modal.querySelector('h3').textContent=alt;
       const full=modal.querySelector('img');full.src=navigator.onLine ? (photo.localsrc||photo.src) : (img.currentSrc||photo.localsrc||photo.src);full.alt=alt;full.width=photo.width||480;full.height=photo.height||300;
-      modal.querySelector('.photo-credit').replaceChildren(creditFor(photo));modal.showModal();
+      const credit=modal.querySelector('.photo-credit');credit.replaceChildren(creditFor(photo));credit.hidden=!credit.hasChildNodes();modal.showModal();
     });
-    const caption=document.createElement('figcaption');caption.append(creditFor(photo));figure.append(button,caption);body.append(figure);
+    const caption=document.createElement('figcaption');caption.append(creditFor(photo));figure.append(button);if(caption.hasChildNodes())figure.append(caption);body.append(figure);
   }
   window.addEventListener('online',()=>{
     for(const figure of document.querySelectorAll('.place-photo[data-retry-photo]')){
